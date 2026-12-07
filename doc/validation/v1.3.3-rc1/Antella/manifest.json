@@ -1,0 +1,51 @@
+{
+  "mode": "steam",
+  "language": "de",
+  "boss": "Jakob",
+  "seed": 123,
+  "width": 1920,
+  "height": 1080,
+  "safeArea": {
+    "left": 0,
+    "top": 0,
+    "right": 512,
+    "bottom": 240
+  },
+  "nativeInsets": {
+    "Left": 0,
+    "Top": 0,
+    "Right": 0,
+    "Bottom": 0
+  },
+  "city": "Antella",
+  "day": 42,
+  "scenarioDays": {
+    "01-city": 45,
+    "02-sana": 42,
+    "03-world-map": 42,
+    "04-trader": 42
+  },
+  "input": "gamepad",
+  "glyphs": "steam",
+  "renderer": "Xbr2",
+  "campaign": {
+    "camp": "Sana",
+    "room": 0,
+    "owner": "Jakob",
+    "rats": 2,
+    "ratTraps": 1,
+    "foodPerDay": 3,
+    "offer": [
+      "item_meat",
+      "item_rags",
+      "item_bones"
+    ],
+    "focusedMaterial": "item_spring"
+  },
+  "captured": [
+    "01-city",
+    "02-sana",
+    "03-world-map",
+    "04-trader"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "classic": {
+    "Runden je Lauf": 100,
+    "Startseed": 123,
+    "Spielverlauf ohne Zeitmessungen identisch": true,
+    "verglichene Zeilen": 2035
+  },
+  "dos": {
+    "Runden je Lauf": 100,
+    "Startseed": 123,
+    "Spielverlauf ohne Zeitmessungen identisch": true,
+    "verglichene Zeilen": 1073
+  },
+  "amiga": {
+    "Runden je Lauf": 100,
+    "Startseed": 123,
+    "Spielverlauf ohne Zeitmessungen identisch": true,
+    "verglichene Zeilen": 1127
+  },
+  "01-city.png": {
+    "Auflösung": "1920 × 1080",
+    "RGB-Pixel in beiden Durchläufen identisch": true,
+    "SHA256 der ersten PNG-Datei": "569dbdfb418bddfddb6084daf81a33fabea0c7b1a9c8285c65d4320557554779"
+  },
+  "02-sana.png": {
+    "Auflösung": "1920 × 1080",
+    "RGB-Pixel in beiden Durchläufen identisch": true,
+    "SHA256 der ersten PNG-Datei": "096ef6c5c5169c416f70a6203f4549f618fc1d42796339a6a3e5d68b4db4521e"
+  },
+  "03-world-map.png": {
+    "Auflösung": "1920 × 1080",
+    "RGB-Pixel in beiden Durchläufen identisch": true,
+    "SHA256 der ersten PNG-Datei": "553999bd73584313a0a8fb7dcadca17d62bfe467bc4fae7bd9998a6adc5fcf06"
+  },
+  "04-trader.png": {
+    "Auflösung": "1920 × 1080",
+    "RGB-Pixel in beiden Durchläufen identisch": true,
+    "SHA256 der ersten PNG-Datei": "a35b5fe609a1688b31dd21f3a10122e77183de439cf9de764a7362d4607f0829"
+  }
+}

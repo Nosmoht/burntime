@@ -1,0 +1,1129 @@
+Burntime headless simulation
+Seed: 123
+Source: new game
+Difficulty: hard
+AI difficulties: P1 hard, P2 hard, P3 hard, P4 hard
+Requested turns: 100
+Completed turns: 100
+Final world day: 101
+Rules: amiga
+Winner: none
+
+Turn processing performance
+- Slow turns (>=1000 ms): 0/100
+- Longest turn: 1 at 126 ms (AI 95 ms, world 28 ms; P1 Gregory 19 ms, P2 Martin 0 ms, P3 Marion 39 ms, P4 Albert 0 ms)
+
+Recovery service locations
+- New Sandez [#0]: restaurant, doctor, pub
+- Lost Hope [#8]: restaurant, pub, doctor
+- Antella [#13]: pub, doctor, restaurant
+- Acid Town [#18]: doctor, pub, restaurant
+- Heavens Gate [#21]: doctor, pub, restaurant
+
+Players
+- P1 Gregory: alive, traveling to Muarab [#5] (1 days left), 4 camps (0 well established), group 1, defenders 4, health 100, food 7, water 3
+  - Gregory (Boss): health 100, food 7, water 3, inventory item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat
+- P2 Martin: dead, at Numea [#14], 0 camps (0 well established), group 1, defenders 0, health 0, food 9, water 5
+  - Martin (Boss): health 0, food 9, water 5, inventory empty
+- P3 Marion: alive, traveling to Reststop [#25] (3 days left), 6 camps (0 well established), group 2, defenders 9, health 66, food 1, water 4
+  - Marion (Boss): health 66, food 1, water 4, inventory item_axe x2, item_empty_wineskin x3
+  - Steelman (Mercenary): health 34, food 1, water 4, inventory empty
+- P4 Albert: dead, at Numea [#14], 0 camps (0 well established), group 1, defenders 0, health 0, food 0, water 2
+  - Albert (Boss): health 0, food 0, water 2, inventory empty
+
+Owned locations and stationed NPCs
+- Muarab [#5]: P1 Gregory, 1 NPC(s); food surplus 2/day; water 6/day; role starter rat camp; items item_knife, item_rat_trap, item_rats x5; highest possible trap item_rat_trap -> item_rats; used trap item_rat_trap -> item_rats
+  - Brian: Mercenary, health 80, food 3, water 0, weapon none, protection none, inventory empty
+- Caves [#6]: P1 Gregory, 1 NPC(s); food surplus 1/day; water 5/day; role high-potential meat/snake camp; items item_bottle, item_knife, item_maggots x6; highest possible trap item_snake_trap -> item_snake; used trap item_knife -> item_maggots
+  - Vince: Mercenary, health 100, food 0, water 0, weapon none, protection none, inventory empty
+- Nakkara [#7]: P1 Gregory, 1 NPC(s); food surplus 1/day; water 1/day; role meat/snake camp needing better water; items item_axe, item_knife, item_maggots x5, item_pants, item_water_bottle, item_wire; highest possible trap item_snake_trap -> item_snake; used trap item_knife -> item_maggots
+  - Creature: Mercenary, health 100, food 1, water 0, weapon none, protection none, inventory item_axe
+- Monastery [#12]: P1 Gregory, 1 NPC(s); food surplus 1/day; water 6/day; role high-potential meat/snake camp; items item_knife, item_maggots x5, item_pitchfork; highest possible trap item_snake_trap -> item_snake; used trap item_knife -> item_maggots
+  - Jeff: Mercenary, health 100, food 1, water 0, weapon none, protection none, inventory empty
+- Sherwood [#24]: P3 Marion, 1 NPC(s); food surplus 1/day; water 7/day; role high-potential meat/snake camp; items item_knife x2, item_maggots x6; highest possible trap item_trap -> item_meat; used trap item_knife x2 -> item_maggots
+  - Gordon: Mercenary, health 39, food 2, water 3, weapon none, protection none, inventory empty
+- Reststop [#25]: P3 Marion, 2 NPC(s); food surplus 1/day; water 5/day; role secondary route camp; items item_knife x2, item_maggots x5; highest possible trap none; used trap item_knife x2 -> item_maggots
+  - Han: Mercenary, health 100, food 2, water 0, weapon none, protection none, inventory empty
+  - Ivan: Mercenary, health 34, food 2, water 0, weapon none, protection none, inventory empty
+- One Man's Heaven [#26]: P3 Marion, 1 NPC(s); food surplus 1/day; water 1/day; role meat/snake camp needing better water; items item_knife x2, item_maggots x5, item_skull; highest possible trap item_snake_trap -> item_snake; used trap item_knife x2 -> item_maggots
+  - Frank: Mercenary, health 100, food 2, water 0, weapon none, protection none, inventory empty
+- Snake Hills [#29]: P3 Marion, 2 NPC(s); food surplus 1/day; water 6/day; role high-potential meat/snake camp; items item_iron_bars, item_knife x4, item_rat_trap, item_rats x4, item_rope, item_wire; highest possible trap item_snake_trap -> item_snake; used trap item_rat_trap -> item_rats
+  - Tex: Mercenary, health 100, food 3, water 0, weapon none, protection none, inventory empty
+  - Bill: Doctor, health 13, food 4, water 0, weapon none, protection none, inventory empty
+- Paradise Camp [#30]: P3 Marion, 2 NPC(s); food surplus 1/day; water 7/day; role high-potential meat/snake camp; items item_knife x2, item_maggots x5; highest possible trap item_trap -> item_meat; used trap item_knife x2 -> item_maggots
+  - Junk: Technician, health 100, food 0, water 0, weapon none, protection none, inventory empty
+  - Crush: Mercenary, health 100, food 2, water 0, weapon none, protection none, inventory empty
+- Hard Mans Death [#31]: P3 Marion, 1 NPC(s); food surplus 1/day; water 4/day; role starter rat camp; items item_knife, item_maggots x6, item_wire; highest possible trap item_rat_trap -> item_rats; used trap item_knife -> item_maggots
+  - Rumble: Mercenary, health 100, food 0, water 0, weapon none, protection none, inventory empty
+
+Combined camp inventory (room storage and stationed NPCs)
+- P1 Gregory: 32 items, trade value 185; item_axe, item_bottle, item_knife x4, item_maggots x16, item_pants, item_pitchfork, item_rat_trap, item_rats x5, item_water_bottle, item_wire
+- P2 Martin: 0 items, trade value 0; empty
+- P3 Marion: 50 items, trade value 269; item_iron_bars, item_knife x13, item_maggots x27, item_rat_trap, item_rats x4, item_rope, item_skull, item_wire x2
+- P4 Albert: 0 items, trade value 0; empty
+
+Strategic reserves (shared, slotless inventory)
+- P1 Gregory: 0 items, trade value 0; empty
+- P2 Martin: 0 items, trade value 0; empty
+- P3 Marion: 0 items, trade value 0; empty
+- P4 Albert: 0 items, trade value 0; empty
+
+AI economy results
+- P1 Gregory: sustainable camp income 0.0 trade value/day; first advanced trap turn none; snake-trap sightings/purchases 0/0; 25-turn slump components none; prepared city barter arrivals 0 at n/a cargo; incidental city barter visits 0 at n/a cargo; roaming barter encounters 0 at n/a cargo; camp goods collected value 0; barter value offered/acquired 0/0; value consolidations 0; capped-production camp-turns 60
+- P2 Martin: sustainable camp income 0.0 trade value/day; first advanced trap turn none; snake-trap sightings/purchases 0/0; 25-turn slump components none; prepared city barter arrivals 0 at n/a cargo; incidental city barter visits 0 at n/a cargo; roaming barter encounters 0 at n/a cargo; camp goods collected value 0; barter value offered/acquired 0/0; value consolidations 0; capped-production camp-turns 51
+- P3 Marion: sustainable camp income 0.0 trade value/day; first advanced trap turn none; snake-trap sightings/purchases 0/0; 25-turn slump components none; prepared city barter arrivals 0 at n/a cargo; incidental city barter visits 0 at n/a cargo; roaming barter encounters 0 at n/a cargo; camp goods collected value 0; barter value offered/acquired 0/0; value consolidations 0; capped-production camp-turns 87
+- P4 Albert: sustainable camp income 0.0 trade value/day; first advanced trap turn none; snake-trap sightings/purchases 0/0; 25-turn slump components none; prepared city barter arrivals 0 at n/a cargo; incidental city barter visits 0 at n/a cargo; roaming barter encounters 0 at n/a cargo; camp goods collected value 0; barter value offered/acquired 0/0; value consolidations 0; capped-production camp-turns 81
+
+Requirement indicators
+- P1 Gregory: camps at turn 30 3; conquests 0; advanced-trap coverage 1/4 (25%); camp water containers 2/4 (0.5/camp); camps with pumps 0; unmet pump needs 1; city minimum top-ups 0; paid doctor visits 0; generated slump components 0
+- P2 Martin: camps at turn 30 3; conquests 0; advanced-trap coverage 0/0 (0%); camp water containers 0/0 (0.0/camp); camps with pumps 0; unmet pump needs 0; city minimum top-ups 0; paid doctor visits 0; generated slump components 0
+- P3 Marion: camps at turn 30 2; conquests 4; advanced-trap coverage 1/6 (17%); camp water containers 0/6 (0.0/camp); camps with pumps 0; unmet pump needs 1; city minimum top-ups 0; paid doctor visits 0; generated slump components 0
+- P4 Albert: camps at turn 30 2; conquests 4; advanced-trap coverage 0/0 (0%); camp water containers 0/0 (0.0/camp); camps with pumps 0; unmet pump needs 0; city minimum top-ups 0; paid doctor visits 0; generated slump components 0
+
+Timeline
+- Turn 1: P1 Gregory found at Sana [#1]: item_bottle, item_maggots x2, item_rope, item_screws.
+- Turn 1: P1 Gregory moved to strategic reserve: item_screws.
+- Turn 1: P1 Gregory left ground items due to unavailable storage: item_maggots x2, item_rope.
+- Turn 1: P2 Martin found at Desert Point [#9]: item_maggots, item_screws, item_snake.
+- Turn 1: P2 Martin moved to strategic reserve: item_screws.
+- Turn 1: P2 Martin left ground items due to unavailable storage: item_maggots, item_snake.
+- Turn 1: P3 Marion recruited Junk for free.
+- Turn 1: P3 Marion claimed Paradise Camp with Junk.
+- Turn 1: P3 Marion found at Paradise Camp [#30]: item_bottle, item_maggots, item_skull, item_snake.
+- Turn 1: P3 Marion moved to strategic reserve: item_bottle.
+- Turn 1: P3 Marion left ground items due to unavailable storage: item_maggots, item_skull, item_snake.
+- Turn 1: P3 Marion created a camp at Paradise Camp [#30] using Junk (Technician); NPC inventory: empty; camp room items: item_knife x2.
+- Turn 1: P3 Marion room storage at Paradise Camp [#30] gained: item_knife.
+- Turn 1: P4 Albert found at Reststop [#25]: item_maggots, item_snake.
+- Turn 1: P4 Albert retained for inventory or camp storage: item_maggots, item_snake.
+- Turn 1: Paradise Camp [#30] is now held by P3 Marion.
+- Turn 1: P1 Gregory group at Sana [#1]: Gregory: H97/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 1: P2 Martin group at Desert Point [#9]: Martin: H97/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 1: P3 Marion group at Paradise Camp [#30]: Marion: H97/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 1: P4 Albert group at Reststop [#25]: Albert: H97/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 2: P1 Gregory found at Sana [#1]: item_bottle, item_maggots x2, item_rope.
+- Turn 2: P1 Gregory left ground items due to unavailable storage: item_maggots x2, item_rope.
+- Turn 2: P2 Martin found at Desert Point [#9]: item_maggots, item_snake.
+- Turn 2: P2 Martin left ground items due to unavailable storage: item_maggots, item_snake.
+- Turn 2: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 2: P3 Marion found at Paradise Camp [#30]: item_maggots, item_skull, item_snake.
+- Turn 2: P3 Marion left ground items due to unavailable storage: item_maggots, item_skull, item_snake.
+- Turn 2: P3 Marion travels from Paradise Camp [#30] toward Refinery [#27] (2 days).
+- Turn 2: P4 Albert travels toward Sherwood using original amiga AI.
+- Turn 2: P4 Albert travels from Reststop [#25] toward Sherwood [#24] (4 days).
+- Turn 2: P1 Gregory group at Sana [#1]: Gregory: H99/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 2: P2 Martin group at Desert Point [#9]: Martin: H99/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 2: P3 Marion group at Paradise Camp [#30]: Marion: H99/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 2: P4 Albert group at Reststop [#25]: Albert: H99/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 3: P1 Gregory travels toward New Sandez using original amiga AI.
+- Turn 3: P1 Gregory found at Sana [#1]: item_bottle, item_maggots x2, item_rope.
+- Turn 3: P1 Gregory left ground items due to unavailable storage: item_maggots x2, item_rope.
+- Turn 3: P1 Gregory travels from Sana [#1] toward New Sandez [#0] (2 days).
+- Turn 3: P2 Martin travels toward Lost Hope using original amiga AI.
+- Turn 3: P2 Martin found at Desert Point [#9]: item_maggots, item_snake.
+- Turn 3: P2 Martin left ground items due to unavailable storage: item_maggots, item_snake.
+- Turn 3: P2 Martin travels from Desert Point [#9] toward Lost Hope [#8] (4 days).
+- Turn 3: P1 Gregory group at Sana [#1]: Gregory: H100/F6/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 3: P2 Martin group at Desert Point [#9]: Martin: H100/F6/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 3: P3 Marion group at Refinery [#27]: Marion: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 3: P4 Albert group at Reststop [#25]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 4: P3 Marion recruited Bret for free.
+- Turn 4: P3 Marion found at Refinery [#27]: item_bottle x3, item_gloves, item_rat_trap, item_rats, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 4: P3 Marion moved to strategic reserve: item_bottle.
+- Turn 4: P3 Marion left ground items due to unavailable storage: item_rats, item_sweater.
+- Turn 4: P3 Marion hired Bret (Mercenary) at Refinery [#27]; inventory: empty.
+- Turn 4: P1 Gregory group at New Sandez [#0]: Gregory: H100/F5/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 4: P2 Martin group at Desert Point [#9]: Martin: H100/F5/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 4: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Bret: H99/F6/W2, items [empty].
+- Turn 4: P4 Albert group at Reststop [#25]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 5: P1 Gregory recruited Creature for free.
+- Turn 5: P1 Gregory found at New Sandez [#0]: item_iron_bars, item_tires.
+- Turn 5: P1 Gregory retained for inventory or camp storage: item_tires.
+- Turn 5: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 5: P1 Gregory hired Creature (Mercenary) at New Sandez [#0]; inventory: empty.
+- Turn 5: P3 Marion travels toward Snake Hills using original amiga AI.
+- Turn 5: P3 Marion found at Refinery [#27]: item_bottle x2, item_gloves, item_rat_trap, item_rats, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 5: P3 Marion left ground items due to unavailable storage: item_rats, item_sweater.
+- Turn 5: P3 Marion travels from Refinery [#27] toward Snake Hills [#29] (2 days).
+- Turn 5: P1 Gregory group at New Sandez [#0]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H99/F3/W1, items [empty].
+- Turn 5: P2 Martin group at Desert Point [#9]: Martin: H100/F4/W2, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 5: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Bret: H100/F5/W4, items [empty].
+- Turn 5: P4 Albert group at Sherwood [#24]: Albert: H100/F4/W1, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 6: P1 Gregory travels toward Nob Hill using original amiga AI.
+- Turn 6: P1 Gregory found at New Sandez [#0]: item_iron_bars.
+- Turn 6: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 6: P1 Gregory travels from New Sandez [#0] toward Nob Hill [#4] (2 days).
+- Turn 6: P4 Albert recruited Pete for free.
+- Turn 6: P4 Albert claimed Sherwood with Pete.
+- Turn 6: P4 Albert found at Sherwood [#24]: item_ammunition, item_bottle, item_maggots x3, item_sweater, item_tin, item_wire.
+- Turn 6: P4 Albert moved to strategic reserve: item_wire.
+- Turn 6: P4 Albert left ground items due to unavailable storage: item_maggots x3, item_sweater.
+- Turn 6: P4 Albert created a camp at Sherwood [#24] using Pete (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 6: P4 Albert room storage at Sherwood [#24] gained: item_knife.
+- Turn 6: Sherwood [#24] is now held by P4 Albert.
+- Turn 6: P1 Gregory group at New Sandez [#0]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F2/W4, items [empty].
+- Turn 6: P2 Martin group at Lost Hope [#8]: Martin: H100/F3/W1, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 6: P3 Marion group at Snake Hills [#29]: Marion: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Bret: H100/F4/W3, items [empty].
+- Turn 6: P4 Albert group at Sherwood [#24]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 7: P2 Martin recruited Lewis for free.
+- Turn 7: P2 Martin hired Lewis (Mercenary) at Lost Hope [#8]; inventory: empty.
+- Turn 7: P3 Marion claimed Snake Hills with Bret.
+- Turn 7: P3 Marion found at Snake Hills [#29]: item_maggots, item_screws x2, item_snake.
+- Turn 7: P3 Marion moved to strategic reserve: item_screws.
+- Turn 7: P3 Marion retained for inventory or camp storage: item_maggots, item_snake.
+- Turn 7: P3 Marion created a camp at Snake Hills [#29] using Bret (Mercenary); NPC inventory: empty; camp room items: item_bottle, item_hose, item_iron_bars, item_knife x2, item_rope, item_water_bottle, item_wire.
+- Turn 7: P3 Marion Marion's inventory gained: item_axe.
+- Turn 7: P3 Marion room storage at Snake Hills [#29] gained: item_knife.
+- Turn 7: P4 Albert travels toward Reststop using original amiga AI.
+- Turn 7: P4 Albert found at Sherwood [#24]: item_ammunition, item_bottle, item_maggots x3, item_sweater, item_tin.
+- Turn 7: P4 Albert left ground items due to unavailable storage: item_maggots x3, item_sweater.
+- Turn 7: P4 Albert travels from Sherwood [#24] toward Reststop [#25] (4 days).
+- Turn 7: Snake Hills [#29] is now held by P3 Marion.
+- Turn 7: P1 Gregory group at Nob Hill [#4]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F1/W3, items [empty].
+- Turn 7: P2 Martin group at Lost Hope [#8]: Martin: H100/F8/W4, items [item_empty_wineskin x2, item_full_wineskin, item_meat, item_pitchfork]; Lewis: H99/F0/W4, items [empty].
+- Turn 7: P3 Marion group at Snake Hills [#29]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 7: P4 Albert group at Sherwood [#24]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 8: P1 Gregory found at Nob Hill [#4]: item_maggots, item_screws, item_snake, item_wire x2.
+- Turn 8: P1 Gregory moved to strategic reserve: item_wire.
+- Turn 8: P1 Gregory retained for inventory or camp storage: item_maggots, item_snake.
+- Turn 8: P1 Gregory Creature's inventory gained: item_axe.
+- Turn 8: P2 Martin travels toward Dead Wood using original amiga AI.
+- Turn 8: P2 Martin travels from Lost Hope [#8] toward Dead Wood [#15] (4 days).
+- Turn 8: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 8: P3 Marion found at Snake Hills [#29]: item_screws.
+- Turn 8: P3 Marion travels from Snake Hills [#29] toward Refinery [#27] (2 days).
+- Turn 8: P1 Gregory group at Nob Hill [#4]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F8/W4, items [item_axe].
+- Turn 8: P2 Martin group at Lost Hope [#8]: Martin: H100/F7/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Lewis: H100/F8/W4, items [empty].
+- Turn 8: P3 Marion group at Snake Hills [#29]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 8: P4 Albert group at Sherwood [#24]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 9: P1 Gregory found at Nob Hill [#4]: item_screws, item_wire.
+- Turn 9: P1 Gregory group at Nob Hill [#4]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F7/W4, items [item_axe].
+- Turn 9: P2 Martin group at Lost Hope [#8]: Martin: H100/F6/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Lewis: H100/F7/W3, items [empty].
+- Turn 9: P3 Marion group at Refinery [#27]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 9: P4 Albert group at Sherwood [#24]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 10: P1 Gregory travels toward New Sandez using original amiga AI.
+- Turn 10: P1 Gregory found at Nob Hill [#4]: item_screws, item_wire.
+- Turn 10: P1 Gregory travels from Nob Hill [#4] toward New Sandez [#0] (2 days).
+- Turn 10: P3 Marion recruited Crush for free.
+- Turn 10: P3 Marion found at Refinery [#27]: item_bottle x2, item_gloves, item_rat_trap, item_rats, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 10: P3 Marion left ground items due to unavailable storage: item_rats, item_sweater.
+- Turn 10: P3 Marion hired Crush (Mercenary) at Refinery [#27]; inventory: empty.
+- Turn 10: P1 Gregory group at Nob Hill [#4]: Gregory: H100/F6/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F6/W4, items [item_axe].
+- Turn 10: P2 Martin group at Lost Hope [#8]: Martin: H100/F5/W2, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Lewis: H100/F6/W2, items [empty].
+- Turn 10: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat]; Crush: H99/F2/W0, items [empty].
+- Turn 10: P4 Albert group at Reststop [#25]: Albert: H100/F4/W1, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 11: P3 Marion travels toward Paradise Camp using original amiga AI.
+- Turn 11: P3 Marion found at Refinery [#27]: item_bottle x2, item_gloves, item_rat_trap, item_rats, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 11: P3 Marion left ground items due to unavailable storage: item_rats, item_sweater.
+- Turn 11: P3 Marion travels from Refinery [#27] toward Paradise Camp [#30] (2 days).
+- Turn 11: P4 Albert recruited Dennis for free.
+- Turn 11: P4 Albert claimed Reststop with Dennis.
+- Turn 11: P4 Albert created a camp at Reststop [#25] using Dennis (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 11: P4 Albert room storage at Reststop [#25] gained: item_knife.
+- Turn 11: Reststop [#25] is now held by P4 Albert.
+- Turn 11: P1 Gregory group at New Sandez [#0]: Gregory: H100/F5/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F5/W3, items [item_axe].
+- Turn 11: P2 Martin group at Dead Wood [#15]: Martin: H100/F4/W1, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Lewis: H100/F5/W1, items [empty].
+- Turn 11: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat]; Crush: H100/F1/W4, items [empty].
+- Turn 11: P4 Albert group at Reststop [#25]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 12: P1 Gregory recruited Vince for free.
+- Turn 12: P1 Gregory found at New Sandez [#0]: item_iron_bars.
+- Turn 12: P1 Gregory retained for inventory or camp storage: item_iron_bars.
+- Turn 12: P1 Gregory hired Vince (Mercenary) at New Sandez [#0]; inventory: empty.
+- Turn 12: P2 Martin claimed Dead Wood with Lewis.
+- Turn 12: P2 Martin found at Dead Wood [#15]: item_bottle, item_rats, item_snake, item_woodpile.
+- Turn 12: P2 Martin moved to strategic reserve: item_bottle.
+- Turn 12: P2 Martin retained for inventory or camp storage: item_rats, item_snake.
+- Turn 12: P2 Martin created a camp at Dead Wood [#15] using Lewis (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 12: P2 Martin room storage at Dead Wood [#15] gained: item_knife.
+- Turn 12: P4 Albert travels toward Sherwood using original amiga AI.
+- Turn 12: P4 Albert travels from Reststop [#25] toward Sherwood [#24] (4 days).
+- Turn 12: Dead Wood [#15] is now held by P2 Martin.
+- Turn 12: P1 Gregory group at New Sandez [#0]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F8/W4, items [item_axe]; Vince: H99/F3/W0, items [empty].
+- Turn 12: P2 Martin group at Dead Wood [#15]: Martin: H100/F8/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork].
+- Turn 12: P3 Marion group at Paradise Camp [#30]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2, item_meat]; Crush: H100/F0/W3, items [empty].
+- Turn 12: P4 Albert group at Reststop [#25]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 13: P1 Gregory travels toward Nakkara using original amiga AI.
+- Turn 13: P1 Gregory travels from New Sandez [#0] toward Nakkara [#7] (2 days).
+- Turn 13: P2 Martin travels toward Antella using original amiga AI.
+- Turn 13: P2 Martin found at Dead Wood [#15]: item_woodpile.
+- Turn 13: P2 Martin travels from Dead Wood [#15] toward Antella [#13] (2 days).
+- Turn 13: P3 Marion recruited Gordon for free.
+- Turn 13: P3 Marion stationed Crush at Paradise Camp.
+- Turn 13: P3 Marion found at Paradise Camp [#30]: item_maggots, item_skull, item_snake.
+- Turn 13: P3 Marion retained for inventory or camp storage: item_maggots, item_skull, item_snake.
+- Turn 13: P3 Marion hired Gordon (Mercenary) at Paradise Camp [#30]; inventory: empty.
+- Turn 13: P3 Marion stationed Crush (Mercenary) at Paradise Camp [#30]; NPC inventory: empty; camp room items: item_knife x2.
+- Turn 13: P1 Gregory group at New Sandez [#0]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F7/W4, items [item_axe]; Vince: H100/F2/W4, items [empty].
+- Turn 13: P2 Martin group at Dead Wood [#15]: Martin: H100/F7/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork].
+- Turn 13: P3 Marion group at Paradise Camp [#30]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H99/F8/W1, items [empty].
+- Turn 13: P4 Albert group at Reststop [#25]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 14: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 14: P3 Marion travels from Paradise Camp [#30] toward Refinery [#27] (2 days).
+- Turn 14: P1 Gregory group at Nakkara [#7]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Creature: H100/F6/W3, items [item_axe]; Vince: H100/F1/W3, items [empty].
+- Turn 14: P2 Martin group at Antella [#13]: Martin: H100/F6/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork].
+- Turn 14: P3 Marion group at Paradise Camp [#30]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F7/W4, items [empty].
+- Turn 14: P4 Albert group at Reststop [#25]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 15: P1 Gregory claimed Nakkara with Creature.
+- Turn 15: P1 Gregory found at Nakkara [#7]: item_iron_bars, item_knife, item_maggots x2, item_snake.
+- Turn 15: P1 Gregory retained for inventory or camp storage: item_iron_bars, item_maggots x2, item_snake.
+- Turn 15: P1 Gregory created a camp at Nakkara [#7] using Creature (Mercenary); NPC inventory: item_axe; camp room items: item_bottle, item_knife, item_pants, item_water_bottle, item_wire.
+- Turn 15: P1 Gregory room storage at Nakkara [#7] gained: item_knife.
+- Turn 15: P2 Martin recruited Burt for free.
+- Turn 15: P2 Martin hired Burt (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 15: Nakkara [#7] is now held by P1 Gregory.
+- Turn 15: P1 Gregory group at Nakkara [#7]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Vince: H100/F8/W4, items [empty].
+- Turn 15: P2 Martin group at Antella [#13]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Burt: H99/F4/W4, items [empty].
+- Turn 15: P3 Marion group at Refinery [#27]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F6/W3, items [empty].
+- Turn 15: P4 Albert group at Sherwood [#24]: Albert: H100/F4/W1, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 16: P1 Gregory travels toward Caves using original amiga AI.
+- Turn 16: P1 Gregory found at Nakkara [#7]: item_knife.
+- Turn 16: P1 Gregory travels from Nakkara [#7] toward Caves [#6] (3 days).
+- Turn 16: P2 Martin travels toward Gold Town using original amiga AI.
+- Turn 16: P2 Martin travels from Antella [#13] toward Gold Town [#20] (3 days).
+- Turn 16: P3 Marion found at Refinery [#27]: item_bottle x2, item_gloves, item_rat_trap, item_rats, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 16: P3 Marion moved to strategic reserve: item_bottle, item_rat_trap.
+- Turn 16: P3 Marion retained for inventory or camp storage: item_rats.
+- Turn 16: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 16: P4 Albert recruited Ken for free.
+- Turn 16: P4 Albert stationed Ken at Sherwood.
+- Turn 16: P4 Albert found at Sherwood [#24]: item_ammunition, item_bottle, item_maggots x3, item_sweater, item_tin.
+- Turn 16: P4 Albert moved to strategic reserve: item_tin.
+- Turn 16: P4 Albert retained for inventory or camp storage: item_maggots x2.
+- Turn 16: P4 Albert left ground items due to unavailable storage: item_maggots, item_sweater.
+- Turn 16: P4 Albert stationed Ken (Mercenary) at Sherwood [#24]; NPC inventory: empty; camp room items: item_knife.
+- Turn 16: P1 Gregory group at Nakkara [#7]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Vince: H100/F7/W4, items [empty].
+- Turn 16: P2 Martin group at Antella [#13]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Burt: H100/F3/W4, items [empty].
+- Turn 16: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F8/W4, items [empty].
+- Turn 16: P4 Albert group at Sherwood [#24]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 17: P3 Marion found at Refinery [#27]: item_bottle, item_gloves, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 17: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 17: P4 Albert travels toward Reststop using original amiga AI.
+- Turn 17: P4 Albert found at Sherwood [#24]: item_ammunition, item_bottle, item_maggots, item_sweater.
+- Turn 17: P4 Albert left ground items due to unavailable storage: item_maggots, item_sweater.
+- Turn 17: P4 Albert travels from Sherwood [#24] toward Reststop [#25] (4 days).
+- Turn 17: P1 Gregory group at Nakkara [#7]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Vince: H100/F6/W3, items [empty].
+- Turn 17: P2 Martin group at Antella [#13]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork]; Burt: H100/F2/W3, items [empty].
+- Turn 17: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F7/W4, items [empty].
+- Turn 17: P4 Albert group at Sherwood [#24]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 18: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 18: P3 Marion found at Refinery [#27]: item_bottle, item_gloves, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 18: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 18: P3 Marion travels from Refinery [#27] toward Heavens Gate [#21] (2 days).
+- Turn 18: P1 Gregory group at Caves [#6]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat]; Vince: H100/F5/W2, items [empty].
+- Turn 18: P2 Martin group at Gold Town [#20]: Martin: H100/F5/W2, items [item_empty_wineskin x3, item_pitchfork]; Burt: H100/F1/W2, items [empty].
+- Turn 18: P3 Marion group at Refinery [#27]: Marion: H100/F6/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F6/W4, items [empty].
+- Turn 18: P4 Albert group at Sherwood [#24]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 19: P1 Gregory claimed Caves with Vince.
+- Turn 19: P1 Gregory found at Caves [#6]: item_iron_bars, item_tin, item_wire.
+- Turn 19: P1 Gregory moved to strategic reserve: item_tin.
+- Turn 19: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 19: P1 Gregory created a camp at Caves [#6] using Vince (Mercenary); NPC inventory: empty; camp room items: item_bottle, item_broken_pump, item_knife, item_skull.
+- Turn 19: P1 Gregory room storage at Caves [#6] gained: item_knife.
+- Turn 19: P2 Martin recruited Randy for free.
+- Turn 19: P2 Martin claimed Gold Town with Burt.
+- Turn 19: P2 Martin found at Gold Town [#20]: item_knife, item_wire.
+- Turn 19: P2 Martin moved to strategic reserve: item_wire.
+- Turn 19: P2 Martin hired Randy (Mercenary) at Gold Town [#20]; inventory: empty.
+- Turn 19: P2 Martin created a camp at Gold Town [#20] using Burt (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 19: P2 Martin room storage at Gold Town [#20] gained: item_knife.
+- Turn 19: Caves [#6] is now held by P1 Gregory.
+- Turn 19: Gold Town [#20] is now held by P2 Martin.
+- Turn 19: P1 Gregory group at Caves [#6]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 19: P2 Martin group at Gold Town [#20]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Randy: H99/F4/W2, items [empty].
+- Turn 19: P3 Marion group at Heavens Gate [#21]: Marion: H100/F5/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F5/W3, items [empty].
+- Turn 19: P4 Albert group at Sherwood [#24]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 20: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 20: P1 Gregory found at Caves [#6]: item_iron_bars, item_wire.
+- Turn 20: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 20: P1 Gregory travels from Caves [#6] toward Muarab [#5] (4 days).
+- Turn 20: P2 Martin travels toward Devil Rock using original amiga AI.
+- Turn 20: P2 Martin found at Gold Town [#20]: item_knife.
+- Turn 20: P2 Martin travels from Gold Town [#20] toward Devil Rock [#19] (1 days).
+- Turn 20: P3 Marion recruited Rumble for free.
+- Turn 20: P3 Marion found at Heavens Gate [#21]: item_snake.
+- Turn 20: P3 Marion retained for inventory or camp storage: item_snake.
+- Turn 20: P3 Marion hired Rumble (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 20: P1 Gregory group at Caves [#6]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 20: P2 Martin group at Devil Rock [#19]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Randy: H100/F3/W4, items [empty].
+- Turn 20: P3 Marion group at Heavens Gate [#21]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F8/W4, items [empty]; Rumble: H99/F5/W1, items [empty].
+- Turn 20: P4 Albert group at Reststop [#25]: Albert: H100/F4/W1, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 21: P2 Martin recruited Monkey for free.
+- Turn 21: P2 Martin claimed Devil Rock with Randy.
+- Turn 21: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife, item_screws, item_spring.
+- Turn 21: P2 Martin moved to strategic reserve: item_screws.
+- Turn 21: P2 Martin hired Monkey (Mercenary) at Devil Rock [#19]; inventory: empty.
+- Turn 21: P2 Martin created a camp at Devil Rock [#19] using Randy (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 21: P2 Martin room storage at Devil Rock [#19] gained: item_knife.
+- Turn 21: P3 Marion travels toward Snake Hills using original amiga AI.
+- Turn 21: P3 Marion travels from Heavens Gate [#21] toward Snake Hills [#29] (2 days).
+- Turn 21: P4 Albert recruited Whitey for free.
+- Turn 21: P4 Albert stationed Whitey at Reststop.
+- Turn 21: P4 Albert stationed Whitey (Mercenary) at Reststop [#25]; NPC inventory: empty; camp room items: item_knife.
+- Turn 21: Devil Rock [#19] is now held by P2 Martin.
+- Turn 21: P1 Gregory group at Caves [#6]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 21: P2 Martin group at Devil Rock [#19]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Monkey: H99/F0/W2, items [empty].
+- Turn 21: P3 Marion group at Heavens Gate [#21]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F7/W4, items [empty]; Rumble: H100/F4/W4, items [empty].
+- Turn 21: P4 Albert group at Reststop [#25]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 22: P2 Martin travels toward Gold Town using original amiga AI.
+- Turn 22: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife, item_spring.
+- Turn 22: P2 Martin travels from Devil Rock [#19] toward Gold Town [#20] (1 days).
+- Turn 22: P1 Gregory group at Caves [#6]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 22: P2 Martin group at Gold Town [#20]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Monkey: H75/F0/W4, items [empty].
+- Turn 22: P3 Marion group at Snake Hills [#29]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Gordon: H100/F6/W3, items [empty]; Rumble: H100/F3/W3, items [empty].
+- Turn 22: P4 Albert group at Reststop [#25]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 23: P2 Martin recruited Brian for free.
+- Turn 23: P2 Martin stationed Monkey at Gold Town.
+- Turn 23: P2 Martin found at Gold Town [#20]: item_knife.
+- Turn 23: P2 Martin hired Brian (Mercenary) at Gold Town [#20]; inventory: empty.
+- Turn 23: P2 Martin stationed Monkey (Mercenary) at Gold Town [#20]; NPC inventory: empty; camp room items: item_knife.
+- Turn 23: P3 Marion stationed Gordon at Snake Hills.
+- Turn 23: P3 Marion found at Snake Hills [#29]: item_screws.
+- Turn 23: P3 Marion moved to strategic reserve: item_screws.
+- Turn 23: P3 Marion stationed Gordon (Mercenary) at Snake Hills [#29]; NPC inventory: empty; camp room items: item_hose, item_iron_bars, item_knife x2, item_rope, item_water_bottle, item_wire.
+- Turn 23: P4 Albert travels toward Heavens Gate using original amiga AI.
+- Turn 23: P4 Albert travels from Reststop [#25] toward Heavens Gate [#21] (2 days).
+- Turn 23: P1 Gregory group at Muarab [#5]: Gregory: H100/F4/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 23: P2 Martin group at Gold Town [#20]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H99/F1/W2, items [empty].
+- Turn 23: P3 Marion group at Snake Hills [#29]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Rumble: H100/F8/W4, items [empty].
+- Turn 23: P4 Albert group at Reststop [#25]: Albert: H100/F6/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 24: P1 Gregory recruited Sledge for free.
+- Turn 24: P1 Gregory claimed Muarab with Sledge.
+- Turn 24: P1 Gregory found at Muarab [#5]: item_bottle, item_maggots x2, item_screws.
+- Turn 24: P1 Gregory moved to strategic reserve: item_bottle.
+- Turn 24: P1 Gregory retained for inventory or camp storage: item_maggots.
+- Turn 24: P1 Gregory left ground items due to unavailable storage: item_maggots.
+- Turn 24: P1 Gregory created a camp at Muarab [#5] using Sledge (Mercenary); NPC inventory: empty; camp room items: item_knife x2.
+- Turn 24: P1 Gregory room storage at Muarab [#5] gained: item_knife.
+- Turn 24: P2 Martin travels toward Devil Rock using original amiga AI.
+- Turn 24: P2 Martin found at Gold Town [#20]: item_knife.
+- Turn 24: P2 Martin travels from Gold Town [#20] toward Devil Rock [#19] (1 days).
+- Turn 24: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 24: P3 Marion travels from Snake Hills [#29] toward Heavens Gate [#21] (2 days).
+- Turn 24: Muarab [#5] is now held by P1 Gregory.
+- Turn 24: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 24: P2 Martin group at Devil Rock [#19]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F0/W4, items [empty].
+- Turn 24: P3 Marion group at Snake Hills [#29]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Rumble: H100/F7/W4, items [empty].
+- Turn 24: P4 Albert group at Heavens Gate [#21]: Albert: H100/F5/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork].
+- Turn 25: P1 Gregory travels toward Stove Vent using original amiga AI.
+- Turn 25: P1 Gregory found at Muarab [#5]: item_maggots, item_screws.
+- Turn 25: P1 Gregory left ground items due to unavailable storage: item_maggots.
+- Turn 25: P1 Gregory travels from Muarab [#5] toward Stove Vent [#10] (3 days).
+- Turn 25: P2 Martin recruited Caeser for free.
+- Turn 25: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife, item_spring.
+- Turn 25: P2 Martin moved to strategic reserve: item_spring.
+- Turn 25: P2 Martin hired Caeser (Mercenary) at Devil Rock [#19]; inventory: empty.
+- Turn 25: P4 Albert recruited Michele for free.
+- Turn 25: P4 Albert hired Michele (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 25: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 25: P2 Martin group at Devil Rock [#19]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F8/W4, items [empty]; Caeser: H99/F1/W0, items [empty].
+- Turn 25: P3 Marion group at Heavens Gate [#21]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin, item_full_wineskin x2]; Rumble: H100/F6/W3, items [empty].
+- Turn 25: P4 Albert group at Heavens Gate [#21]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H99/F4/W1, items [empty].
+- Turn 26: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife.
+- Turn 26: P3 Marion recruited Tex for free.
+- Turn 26: P3 Marion hired Tex (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 26: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 26: P2 Martin group at Devil Rock [#19]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F7/W4, items [empty]; Caeser: H100/F0/W4, items [empty].
+- Turn 26: P3 Marion group at Heavens Gate [#21]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F8/W4, items [empty]; Tex: H99/F5/W4, items [empty].
+- Turn 26: P4 Albert group at Heavens Gate [#21]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H100/F3/W4, items [empty].
+- Turn 27: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife.
+- Turn 27: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 27: P3 Marion travels from Heavens Gate [#21] toward Refinery [#27] (2 days).
+- Turn 27: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 27: P2 Martin group at Devil Rock [#19]: Martin: H100/F6/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F6/W4, items [empty]; Caeser: H75/F0/W4, items [empty].
+- Turn 27: P3 Marion group at Heavens Gate [#21]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F7/W4, items [empty]; Tex: H100/F4/W4, items [empty].
+- Turn 27: P4 Albert group at Heavens Gate [#21]: Albert: H100/F6/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H100/F2/W4, items [empty].
+- Turn 28: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 28: P1 Gregory found at Stove Vent [#10]: item_knife, item_maggots, item_rags, item_wire.
+- Turn 28: P1 Gregory moved to strategic reserve: item_wire.
+- Turn 28: P1 Gregory retained for inventory or camp storage: item_maggots.
+- Turn 28: P1 Gregory travels from Stove Vent [#10] toward Muarab [#5] (3 days).
+- Turn 28: P2 Martin travels toward Gold Town using original amiga AI.
+- Turn 28: P2 Martin found at Devil Rock [#19]: item_bottle, item_knife.
+- Turn 28: P2 Martin travels from Devil Rock [#19] toward Gold Town [#20] (1 days).
+- Turn 28: P4 Albert travels toward Reststop using original amiga AI.
+- Turn 28: P4 Albert travels from Heavens Gate [#21] toward Reststop [#25] (2 days).
+- Turn 28: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 28: P2 Martin group at Gold Town [#20]: Martin: H100/F5/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F5/W4, items [empty]; Caeser: H52/F0/W4, items [empty].
+- Turn 28: P3 Marion group at Refinery [#27]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F6/W3, items [empty]; Tex: H100/F3/W3, items [empty].
+- Turn 28: P4 Albert group at Heavens Gate [#21]: Albert: H100/F5/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H100/F1/W4, items [empty].
+- Turn 29: P2 Martin found at Gold Town [#20]: item_knife.
+- Turn 29: P3 Marion found at Refinery [#27]: item_bottle, item_gloves, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 29: P3 Marion moved to strategic reserve: item_bottle.
+- Turn 29: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 29: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 29: P2 Martin group at Gold Town [#20]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F8/W4, items [empty]; Caeser: H54/F8/W4, items [empty].
+- Turn 29: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F8/W4, items [empty]; Tex: H100/F8/W4, items [empty].
+- Turn 29: P4 Albert group at Reststop [#25]: Albert: H100/F4/W3, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H100/F0/W3, items [empty].
+- Turn 30: P2 Martin travels toward Antella using original amiga AI.
+- Turn 30: P2 Martin found at Gold Town [#20]: item_knife.
+- Turn 30: P2 Martin travels from Gold Town [#20] toward Antella [#13] (3 days).
+- Turn 30: P3 Marion travels toward Hard Mans Death using original amiga AI.
+- Turn 30: P3 Marion found at Refinery [#27]: item_gloves, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 30: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 30: P3 Marion travels from Refinery [#27] toward Hard Mans Death [#31] (2 days).
+- Turn 30: P4 Albert recruited Rose for free.
+- Turn 30: P4 Albert hired Rose (Technician) at Reststop [#25]; inventory: empty.
+- Turn 30: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 30: P2 Martin group at Gold Town [#20]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F7/W4, items [empty]; Caeser: H56/F7/W4, items [empty].
+- Turn 30: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F7/W4, items [empty]; Tex: H100/F7/W4, items [empty].
+- Turn 30: P4 Albert group at Reststop [#25]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_meat, item_pitchfork]; Michele: H100/F8/W4, items [empty]; Rose: H99/F0/W0, items [empty].
+- Turn 31: P1 Gregory recruited Peter for free.
+- Turn 31: P1 Gregory stationed Peter at Muarab.
+- Turn 31: P1 Gregory found at Muarab [#5]: item_maggots, item_screws.
+- Turn 31: P1 Gregory moved to strategic reserve: item_screws.
+- Turn 31: P1 Gregory left ground items due to unavailable storage: item_maggots.
+- Turn 31: P1 Gregory stationed Peter (Mercenary) at Muarab [#5]; NPC inventory: empty; camp room items: item_knife x2.
+- Turn 31: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 31: P2 Martin group at Gold Town [#20]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F6/W3, items [empty]; Caeser: H58/F6/W3, items [empty].
+- Turn 31: P3 Marion group at Hard Mans Death [#31]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Rumble: H100/F6/W3, items [empty]; Tex: H100/F6/W3, items [empty].
+- Turn 31: P4 Albert group at Reststop [#25]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F7/W4, items [empty]; Rose: H100/F8/W4, items [empty].
+- Turn 32: P1 Gregory travels toward Stove Vent using original amiga AI.
+- Turn 32: P1 Gregory found at Muarab [#5]: item_maggots.
+- Turn 32: P1 Gregory left ground items due to unavailable storage: item_maggots.
+- Turn 32: P1 Gregory travels from Muarab [#5] toward Stove Vent [#10] (3 days).
+- Turn 32: P3 Marion recruited Chang for free.
+- Turn 32: P3 Marion claimed Hard Mans Death with Rumble.
+- Turn 32: P3 Marion found at Hard Mans Death [#31]: item_bones, item_fur, item_rats, item_skull, item_tires x3.
+- Turn 32: P3 Marion retained for inventory or camp storage: item_rats, item_skull.
+- Turn 32: P3 Marion left ground items due to unavailable storage: item_bones, item_fur, item_tires x3.
+- Turn 32: P3 Marion hired Chang (Mercenary) at Hard Mans Death [#31]; inventory: empty.
+- Turn 32: P3 Marion created a camp at Hard Mans Death [#31] using Rumble (Mercenary); NPC inventory: empty; camp room items: item_knife, item_wire.
+- Turn 32: P3 Marion room storage at Hard Mans Death [#31] gained: item_knife.
+- Turn 32: Hard Mans Death [#31] is now held by P3 Marion.
+- Turn 32: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 32: P2 Martin group at Antella [#13]: Martin: H100/F5/W2, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F5/W2, items [empty]; Caeser: H60/F5/W2, items [empty].
+- Turn 32: P3 Marion group at Hard Mans Death [#31]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F8/W4, items [empty]; Chang: H99/F2/W2, items [empty].
+- Turn 32: P4 Albert group at Reststop [#25]: Albert: H100/F6/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F6/W4, items [empty]; Rose: H100/F7/W4, items [empty].
+- Turn 33: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 33: P3 Marion found at Hard Mans Death [#31]: item_bones, item_fur, item_tires x3.
+- Turn 33: P3 Marion left ground items due to unavailable storage: item_bones, item_fur, item_tires x3.
+- Turn 33: P3 Marion travels from Hard Mans Death [#31] toward Refinery [#27] (2 days).
+- Turn 33: P4 Albert travels toward Heavens Gate using original amiga AI.
+- Turn 33: P4 Albert travels from Reststop [#25] toward Heavens Gate [#21] (2 days).
+- Turn 33: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 33: P2 Martin group at Antella [#13]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F8/W4, items [empty]; Caeser: H92/F8/W4, items [empty].
+- Turn 33: P3 Marion group at Hard Mans Death [#31]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F7/W4, items [empty]; Chang: H100/F1/W4, items [empty].
+- Turn 33: P4 Albert group at Reststop [#25]: Albert: H100/F5/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F5/W4, items [empty]; Rose: H100/F6/W4, items [empty].
+- Turn 34: P2 Martin recruited Pokey for free.
+- Turn 34: P2 Martin hired Pokey (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 34: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 34: P2 Martin group at Antella [#13]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F8/W4, items [empty]; Caeser: H100/F8/W4, items [empty]; Pokey: H74/F5/W0, items [empty].
+- Turn 34: P3 Marion group at Refinery [#27]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F6/W3, items [empty]; Chang: H100/F0/W3, items [empty].
+- Turn 34: P4 Albert group at Heavens Gate [#21]: Albert: H100/F4/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F4/W3, items [empty]; Rose: H100/F5/W3, items [empty].
+- Turn 35: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 35: P1 Gregory found at Stove Vent [#10]: item_knife, item_rags.
+- Turn 35: P1 Gregory moved to strategic reserve: item_rags.
+- Turn 35: P1 Gregory travels from Stove Vent [#10] toward Muarab [#5] (3 days).
+- Turn 35: P3 Marion recruited Bill for free.
+- Turn 35: P3 Marion found at Refinery [#27]: item_gloves, item_screws, item_spring, item_sweater, item_woodpile.
+- Turn 35: P3 Marion moved to strategic reserve: item_woodpile.
+- Turn 35: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 35: P3 Marion hired Bill (Doctor) at Refinery [#27]; inventory: empty.
+- Turn 35: P4 Albert recruited Luke for free.
+- Turn 35: P4 Albert hired Luke (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 35: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 35: P2 Martin group at Antella [#13]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F7/W4, items [empty]; Caeser: H100/F7/W4, items [empty]; Pokey: H76/F4/W4, items [empty].
+- Turn 35: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F8/W4, items [empty]; Chang: H100/F8/W4, items [empty]; Bill: H75/F0/W0, items [empty].
+- Turn 35: P4 Albert group at Heavens Gate [#21]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F8/W4, items [empty]; Rose: H100/F8/W4, items [empty]; Luke: H99/F0/W0, items [empty].
+- Turn 36: P2 Martin travels toward Dead Wood using original amiga AI.
+- Turn 36: P2 Martin travels from Antella [#13] toward Dead Wood [#15] (2 days).
+- Turn 36: P3 Marion found at Refinery [#27]: item_gloves, item_screws, item_spring, item_sweater.
+- Turn 36: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 36: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 36: P2 Martin group at Antella [#13]: Martin: H100/F6/W4, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F6/W4, items [empty]; Caeser: H100/F6/W4, items [empty]; Pokey: H78/F3/W4, items [empty].
+- Turn 36: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F7/W4, items [empty]; Chang: H100/F7/W4, items [empty]; Bill: H54/F0/W4, items [empty].
+- Turn 36: P4 Albert group at Heavens Gate [#21]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F7/W4, items [empty]; Rose: H100/F7/W4, items [empty]; Luke: H75/F0/W4, items [empty].
+- Turn 37: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 37: P3 Marion found at Refinery [#27]: item_gloves, item_screws, item_spring, item_sweater.
+- Turn 37: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 37: P3 Marion travels from Refinery [#27] toward Heavens Gate [#21] (2 days).
+- Turn 37: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 37: P2 Martin group at Dead Wood [#15]: Martin: H100/F5/W3, items [item_empty_wineskin x3, item_pitchfork]; Brian: H100/F5/W3, items [empty]; Caeser: H100/F5/W3, items [empty]; Pokey: H80/F2/W3, items [empty].
+- Turn 37: P3 Marion group at Refinery [#27]: Marion: H100/F6/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F6/W4, items [empty]; Chang: H100/F6/W4, items [empty]; Bill: H33/F0/W4, items [empty].
+- Turn 37: P4 Albert group at Heavens Gate [#21]: Albert: H100/F6/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F6/W4, items [empty]; Rose: H100/F6/W4, items [empty]; Luke: H52/F0/W4, items [empty].
+- Turn 38: P1 Gregory upgraded Muarab with item_rat_trap.
+- Turn 38: P1 Gregory found at Muarab [#5]: item_maggots.
+- Turn 38: P1 Gregory retained for inventory or camp storage: item_maggots.
+- Turn 38: P1 Gregory room storage at Muarab [#5] gained: item_rat_trap.
+- Turn 38: P2 Martin stationed Brian at Dead Wood.
+- Turn 38: P2 Martin found at Dead Wood [#15]: item_woodpile.
+- Turn 38: P2 Martin moved to strategic reserve: item_woodpile.
+- Turn 38: P2 Martin stationed Brian (Mercenary) at Dead Wood [#15]; NPC inventory: empty; camp room items: item_knife.
+- Turn 38: P4 Albert travels toward Snake Hills using original amiga AI.
+- Turn 38: P4 Albert travels from Heavens Gate [#21] toward Snake Hills [#29] (2 days).
+- Turn 38: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 38: P2 Martin group at Dead Wood [#15]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F8/W4, items [empty]; Pokey: H82/F8/W4, items [empty].
+- Turn 38: P3 Marion group at Heavens Gate [#21]: Marion: H100/F5/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F5/W3, items [empty]; Chang: H100/F5/W3, items [empty]; Bill: H8/F0/W3, items [empty].
+- Turn 38: P4 Albert group at Heavens Gate [#21]: Albert: H100/F5/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F5/W4, items [empty]; Rose: H100/F5/W4, items [empty]; Luke: H29/F0/W4, items [empty].
+- Turn 39: P1 Gregory travels toward Caves using original amiga AI.
+- Turn 39: P1 Gregory travels from Muarab [#5] toward Caves [#6] (4 days).
+- Turn 39: P2 Martin travels toward Factory using original amiga AI.
+- Turn 39: P2 Martin travels from Dead Wood [#15] toward Factory [#22] (2 days).
+- Turn 39: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 39: P2 Martin group at Dead Wood [#15]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F7/W4, items [empty]; Pokey: H84/F7/W4, items [empty].
+- Turn 39: P3 Marion group at Heavens Gate [#21]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F8/W4, items [empty]; Chang: H100/F8/W4, items [empty]; Bill: H38/F8/W4, items [empty].
+- Turn 39: P4 Albert group at Snake Hills [#29]: Albert: H100/F4/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Michele: H100/F4/W3, items [empty]; Rose: H100/F4/W3, items [empty]; Luke: H4/F0/W3, items [empty].
+- Turn 40: P4 Albert defeated opposition at Snake Hills.
+- Turn 40: P4 Albert claimed Snake Hills with Michele.
+- Turn 40: P4 Albert created a camp at Snake Hills [#29] using Michele (Mercenary); NPC inventory: empty; camp room items: item_hose, item_iron_bars, item_knife x3, item_maggots x6, item_rope, item_water_bottle, item_wire.
+- Turn 40: P4 Albert room storage at Snake Hills [#29] gained: item_knife.
+- Turn 40: Snake Hills [#29] is now held by P4 Albert.
+- Turn 40: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 40: P2 Martin group at Factory [#22]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F6/W3, items [empty]; Pokey: H86/F6/W3, items [empty].
+- Turn 40: P3 Marion group at Heavens Gate [#21]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F7/W4, items [empty]; Chang: H100/F7/W4, items [empty]; Bill: H38/F7/W4, items [empty].
+- Turn 40: P4 Albert group at Snake Hills [#29]: Albert: H64/F3/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Rose: H95/F3/W4, items [empty].
+- Turn 41: P2 Martin found at Factory [#22]: item_snake_trap.
+- Turn 41: P2 Martin moved to strategic reserve: item_snake_trap.
+- Turn 41: P4 Albert travels toward One Man's Heaven using original amiga AI.
+- Turn 41: P4 Albert travels from Snake Hills [#29] toward One Man's Heaven [#26] (3 days).
+- Turn 41: P1 Gregory group at Muarab [#5]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 41: P2 Martin group at Factory [#22]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F8/W4, items [empty]; Pokey: H88/F8/W4, items [empty].
+- Turn 41: P3 Marion group at Heavens Gate [#21]: Marion: H100/F6/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F6/W4, items [empty]; Chang: H100/F6/W4, items [empty]; Bill: H38/F6/W4, items [empty].
+- Turn 41: P4 Albert group at Snake Hills [#29]: Albert: H66/F2/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Rose: H97/F2/W4, items [empty].
+- Turn 42: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 42: P3 Marion travels from Heavens Gate [#21] toward Refinery [#27] (2 days).
+- Turn 42: P1 Gregory group at Caves [#6]: Gregory: H100/F4/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 42: P2 Martin group at Factory [#22]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F7/W4, items [empty]; Pokey: H90/F7/W4, items [empty].
+- Turn 42: P3 Marion group at Heavens Gate [#21]: Marion: H100/F5/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F5/W4, items [empty]; Chang: H100/F5/W4, items [empty]; Bill: H38/F5/W4, items [empty].
+- Turn 42: P4 Albert group at Snake Hills [#29]: Albert: H68/F1/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Rose: H99/F1/W3, items [empty].
+- Turn 43: P1 Gregory found at Caves [#6]: item_iron_bars, item_wire.
+- Turn 43: P1 Gregory moved to strategic reserve: item_wire.
+- Turn 43: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 43: P1 Gregory group at Caves [#6]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 43: P2 Martin group at Factory [#22]: Martin: H100/F6/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F6/W4, items [empty]; Pokey: H92/F6/W4, items [empty].
+- Turn 43: P3 Marion group at Refinery [#27]: Marion: H100/F4/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F4/W3, items [empty]; Chang: H100/F4/W3, items [empty]; Bill: H38/F4/W3, items [empty].
+- Turn 43: P4 Albert group at One Man's Heaven [#26]: Albert: H70/F0/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Rose: H100/F0/W2, items [empty].
+- Turn 44: P1 Gregory travels toward Nakkara using original amiga AI.
+- Turn 44: P1 Gregory found at Caves [#6]: item_iron_bars.
+- Turn 44: P1 Gregory left ground items due to unavailable storage: item_iron_bars.
+- Turn 44: P1 Gregory travels from Caves [#6] toward Nakkara [#7] (3 days).
+- Turn 44: P2 Martin travels toward Nirvana using original amiga AI.
+- Turn 44: P2 Martin travels from Factory [#22] toward Nirvana [#34] (3 days).
+- Turn 44: P3 Marion found at Refinery [#27]: item_gloves, item_screws, item_spring, item_sweater.
+- Turn 44: P3 Marion moved to strategic reserve: item_screws.
+- Turn 44: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 44: P4 Albert claimed One Man's Heaven with Rose.
+- Turn 44: P4 Albert found at One Man's Heaven [#26]: item_maggots, item_rats, item_snake.
+- Turn 44: P4 Albert retained for inventory or camp storage: item_maggots, item_rats, item_snake.
+- Turn 44: P4 Albert created a camp at One Man's Heaven [#26] using Rose (Technician); NPC inventory: empty; camp room items: item_knife, item_skull.
+- Turn 44: P4 Albert room storage at One Man's Heaven [#26] gained: item_knife.
+- Turn 44: One Man's Heaven [#26] is now held by P4 Albert.
+- Turn 44: P1 Gregory group at Caves [#6]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 44: P2 Martin group at Factory [#22]: Martin: H100/F5/W4, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F5/W4, items [empty]; Pokey: H94/F5/W4, items [empty].
+- Turn 44: P3 Marion group at Refinery [#27]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F8/W4, items [empty]; Chang: H100/F8/W4, items [empty]; Bill: H38/F8/W4, items [empty].
+- Turn 44: P4 Albert group at One Man's Heaven [#26]: Albert: H72/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 45: P3 Marion travels toward Snake Hills using original amiga AI.
+- Turn 45: P3 Marion found at Refinery [#27]: item_gloves, item_spring, item_sweater.
+- Turn 45: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 45: P3 Marion travels from Refinery [#27] toward Snake Hills [#29] (2 days).
+- Turn 45: P4 Albert travels toward Nameless Town using original amiga AI.
+- Turn 45: P4 Albert travels from One Man's Heaven [#26] toward Nameless Town [#33] (2 days).
+- Turn 45: P1 Gregory group at Caves [#6]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 45: P2 Martin group at Factory [#22]: Martin: H100/F4/W3, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F4/W3, items [empty]; Pokey: H96/F4/W3, items [empty].
+- Turn 45: P3 Marion group at Refinery [#27]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F7/W4, items [empty]; Chang: H100/F7/W4, items [empty]; Bill: H38/F7/W4, items [empty].
+- Turn 45: P4 Albert group at One Man's Heaven [#26]: Albert: H74/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 46: P1 Gregory group at Nakkara [#7]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 46: P2 Martin group at Nirvana [#34]: Martin: H100/F3/W2, items [item_empty_wineskin x3, item_pitchfork]; Caeser: H100/F3/W2, items [empty]; Pokey: H98/F3/W2, items [empty].
+- Turn 46: P3 Marion group at Snake Hills [#29]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Tex: H100/F6/W3, items [empty]; Chang: H100/F6/W3, items [empty]; Bill: H38/F6/W3, items [empty].
+- Turn 46: P4 Albert group at Nameless Town [#33]: Albert: H76/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 47: P1 Gregory found at Nakkara [#7]: item_knife.
+- Turn 47: P2 Martin claimed Nirvana with Caeser.
+- Turn 47: P2 Martin found at Nirvana [#34]: item_gas_canister, item_knife, item_maggots, item_pitchfork, item_wire, item_woodpile.
+- Turn 47: P2 Martin moved to strategic reserve: item_pitchfork, item_wire.
+- Turn 47: P2 Martin retained for inventory or camp storage: item_maggots.
+- Turn 47: P2 Martin left ground items due to unavailable storage: item_gas_canister.
+- Turn 47: P2 Martin created a camp at Nirvana [#34] using Caeser (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 47: P2 Martin Martin's inventory gained: item_pitchfork.
+- Turn 47: P2 Martin room storage at Nirvana [#34] gained: item_knife.
+- Turn 47: P3 Marion defeated opposition at Snake Hills.
+- Turn 47: P3 Marion claimed Snake Hills with Tex.
+- Turn 47: P3 Marion created a camp at Snake Hills [#29] using Tex (Mercenary); NPC inventory: empty; camp room items: item_hose, item_iron_bars, item_knife x4, item_maggots x6, item_rope, item_water_bottle, item_wire.
+- Turn 47: P3 Marion room storage at Snake Hills [#29] gained: item_knife.
+- Turn 47: P4 Albert recruited Simon for free.
+- Turn 47: P4 Albert claimed Nameless Town with Simon.
+- Turn 47: P4 Albert found at Nameless Town [#33]: item_bottle, item_knife, item_maggots, item_wire, item_woodpile.
+- Turn 47: P4 Albert moved to strategic reserve: item_wire.
+- Turn 47: P4 Albert retained for inventory or camp storage: item_maggots.
+- Turn 47: P4 Albert created a camp at Nameless Town [#33] using Simon (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 47: P4 Albert room storage at Nameless Town [#33] gained: item_knife.
+- Turn 47: Snake Hills [#29] is now held by P3 Marion.
+- Turn 47: Nameless Town [#33] is now held by P4 Albert.
+- Turn 47: Nirvana [#34] is now held by P2 Martin.
+- Turn 47: P1 Gregory group at Nakkara [#7]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 47: P2 Martin group at Nirvana [#34]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Pokey: H100/F8/W4, items [empty].
+- Turn 47: P3 Marion group at Snake Hills [#29]: Marion: H86/F5/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Chang: H100/F5/W4, items [empty]; Bill: H38/F5/W4, items [empty].
+- Turn 47: P4 Albert group at Nameless Town [#33]: Albert: H78/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 48: P1 Gregory travels toward Caves using original amiga AI.
+- Turn 48: P1 Gregory found at Nakkara [#7]: item_knife.
+- Turn 48: P1 Gregory travels from Nakkara [#7] toward Caves [#6] (3 days).
+- Turn 48: P2 Martin travels toward Anif using original amiga AI.
+- Turn 48: P2 Martin found at Nirvana [#34]: item_gas_canister, item_knife, item_woodpile.
+- Turn 48: P2 Martin left ground items due to unavailable storage: item_gas_canister.
+- Turn 48: P2 Martin travels from Nirvana [#34] toward Anif [#36] (3 days).
+- Turn 48: P3 Marion travels toward Outback using original amiga AI.
+- Turn 48: P3 Marion travels from Snake Hills [#29] toward Outback [#28] (4 days).
+- Turn 48: P4 Albert travels toward Antella using original amiga AI.
+- Turn 48: P4 Albert found at Nameless Town [#33]: item_bottle, item_knife, item_woodpile.
+- Turn 48: P4 Albert travels from Nameless Town [#33] toward Antella [#13] (3 days).
+- Turn 48: P1 Gregory group at Nakkara [#7]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 48: P2 Martin group at Nirvana [#34]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Pokey: H100/F7/W4, items [empty].
+- Turn 48: P3 Marion group at Snake Hills [#29]: Marion: H90/F4/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Chang: H100/F4/W4, items [empty]; Bill: H38/F4/W4, items [empty].
+- Turn 48: P4 Albert group at Nameless Town [#33]: Albert: H80/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 49: P1 Gregory group at Nakkara [#7]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 49: P2 Martin group at Nirvana [#34]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2]; Pokey: H100/F6/W3, items [empty].
+- Turn 49: P3 Marion group at Snake Hills [#29]: Marion: H94/F3/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Chang: H100/F3/W3, items [empty]; Bill: H38/F3/W3, items [empty].
+- Turn 49: P4 Albert group at Nameless Town [#33]: Albert: H82/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 50: P1 Gregory group at Caves [#6]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 50: P2 Martin group at Anif [#36]: Martin: H100/F5/W2, items [item_empty_wineskin x3, item_pitchfork x2]; Pokey: H100/F5/W2, items [empty].
+- Turn 50: P3 Marion group at Snake Hills [#29]: Marion: H98/F2/W2, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Chang: H100/F2/W2, items [empty]; Bill: H38/F2/W2, items [empty].
+- Turn 50: P4 Albert group at Antella [#13]: Albert: H84/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork].
+- Turn 51: P1 Gregory found at Caves [#6]: item_iron_bars.
+- Turn 51: P1 Gregory retained for inventory or camp storage: item_iron_bars.
+- Turn 51: P2 Martin recruited Stinger for free.
+- Turn 51: P2 Martin claimed Anif with Pokey.
+- Turn 51: P2 Martin found at Anif [#36]: item_bottle, item_maggots.
+- Turn 51: P2 Martin moved to strategic reserve: item_bottle.
+- Turn 51: P2 Martin retained for inventory or camp storage: item_maggots.
+- Turn 51: P2 Martin hired Stinger (Mercenary) at Anif [#36]; inventory: empty.
+- Turn 51: P2 Martin created a camp at Anif [#36] using Pokey (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 51: P2 Martin room storage at Anif [#36] gained: item_knife.
+- Turn 51: P4 Albert recruited Roger for free.
+- Turn 51: P4 Albert hired Roger (Technician) at Antella [#13]; inventory: empty.
+- Turn 51: Anif [#36] is now held by P2 Martin.
+- Turn 51: P1 Gregory group at Caves [#6]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 51: P2 Martin group at Anif [#36]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H99/F6/W2, items [empty].
+- Turn 51: P3 Marion group at Outback [#28]: Marion: H100/F1/W1, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Chang: H100/F1/W1, items [empty]; Bill: H38/F1/W1, items [empty].
+- Turn 51: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Roger: H99/F2/W2, items [empty].
+- Turn 52: P1 Gregory travels toward Monastery using original amiga AI.
+- Turn 52: P1 Gregory travels from Caves [#6] toward Monastery [#12] (3 days).
+- Turn 52: P2 Martin travels toward Outback using original amiga AI.
+- Turn 52: P2 Martin travels from Anif [#36] toward Outback [#28] (3 days).
+- Turn 52: P3 Marion recruited Frank for free.
+- Turn 52: P3 Marion claimed Outback with Chang.
+- Turn 52: P3 Marion found at Outback [#28]: item_knife, item_screws, item_tin.
+- Turn 52: P3 Marion moved to strategic reserve: item_tin.
+- Turn 52: P3 Marion hired Frank (Mercenary) at Outback [#28]; inventory: empty.
+- Turn 52: P3 Marion created a camp at Outback [#28] using Chang (Mercenary); NPC inventory: empty; camp room items: item_knife.
+- Turn 52: P3 Marion room storage at Outback [#28] gained: item_knife.
+- Turn 52: P4 Albert travels toward Nameless Town using original amiga AI.
+- Turn 52: P4 Albert travels from Antella [#13] toward Nameless Town [#33] (3 days).
+- Turn 52: Outback [#28] is now held by P3 Marion.
+- Turn 52: P1 Gregory group at Caves [#6]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 52: P2 Martin group at Anif [#36]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H100/F5/W4, items [empty].
+- Turn 52: P3 Marion group at Outback [#28]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Bill: H38/F8/W4, items [empty]; Frank: H100/F3/W1, items [empty].
+- Turn 52: P4 Albert group at Antella [#13]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Roger: H100/F1/W4, items [empty].
+- Turn 53: P3 Marion travels toward Snake Hills using original amiga AI.
+- Turn 53: P3 Marion found at Outback [#28]: item_knife, item_screws.
+- Turn 53: P3 Marion travels from Outback [#28] toward Snake Hills [#29] (4 days).
+- Turn 53: P1 Gregory group at Caves [#6]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 53: P2 Martin group at Anif [#36]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H100/F4/W3, items [empty].
+- Turn 53: P3 Marion group at Outback [#28]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Bill: H38/F7/W4, items [empty]; Frank: H100/F2/W4, items [empty].
+- Turn 53: P4 Albert group at Antella [#13]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Roger: H100/F0/W3, items [empty].
+- Turn 54: P1 Gregory group at Monastery [#12]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 54: P2 Martin group at Outback [#28]: Martin: H100/F5/W2, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H100/F3/W2, items [empty].
+- Turn 54: P3 Marion group at Outback [#28]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Bill: H38/F6/W3, items [empty]; Frank: H100/F1/W3, items [empty].
+- Turn 54: P4 Albert group at Nameless Town [#33]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Roger: H75/F0/W2, items [empty].
+- Turn 55: P1 Gregory recruited Jeff for free.
+- Turn 55: P1 Gregory claimed Monastery with Jeff.
+- Turn 55: P1 Gregory found at Monastery [#12]: item_empty_canteen, item_rags, item_woodpile.
+- Turn 55: P1 Gregory moved to strategic reserve: item_woodpile.
+- Turn 55: P1 Gregory created a camp at Monastery [#12] using Jeff (Mercenary); NPC inventory: empty; camp room items: item_knife, item_pitchfork.
+- Turn 55: P1 Gregory room storage at Monastery [#12] gained: item_knife.
+- Turn 55: P2 Martin remains contested at Outback.
+- Turn 55: P2 Martin travels toward Anif using original amiga AI.
+- Turn 55: P2 Martin found at Outback [#28]: item_knife, item_screws.
+- Turn 55: P2 Martin moved to strategic reserve: item_screws.
+- Turn 55: P2 Martin travels from Outback [#28] toward Anif [#36] (3 days).
+- Turn 55: P4 Albert recruited Cooper for free.
+- Turn 55: P4 Albert stationed Roger at Nameless Town.
+- Turn 55: P4 Albert found at Nameless Town [#33]: item_bottle, item_knife, item_woodpile.
+- Turn 55: P4 Albert moved to strategic reserve: item_woodpile.
+- Turn 55: P4 Albert hired Cooper (Mercenary) at Nameless Town [#33]; inventory: empty.
+- Turn 55: P4 Albert stationed Roger (Technician) at Nameless Town [#33]; NPC inventory: empty; camp room items: item_knife.
+- Turn 55: Monastery [#12] is now held by P1 Gregory.
+- Turn 55: P1 Gregory group at Monastery [#12]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 55: P2 Martin group at Outback [#28]: Martin: H66/F4/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H75/F2/W4, items [empty].
+- Turn 55: P3 Marion group at Outback [#28]: Marion: H100/F5/W2, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Bill: H38/F5/W2, items [empty]; Frank: H100/F0/W2, items [empty].
+- Turn 55: P4 Albert group at Nameless Town [#33]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H99/F1/W1, items [empty].
+- Turn 56: P1 Gregory travels toward Numea using original amiga AI.
+- Turn 56: P1 Gregory found at Monastery [#12]: item_empty_canteen, item_rags.
+- Turn 56: P1 Gregory travels from Monastery [#12] toward Numea [#14] (4 days).
+- Turn 56: P4 Albert travels toward Antella using original amiga AI.
+- Turn 56: P4 Albert found at Nameless Town [#33]: item_bottle, item_knife.
+- Turn 56: P4 Albert travels from Nameless Town [#33] toward Antella [#13] (3 days).
+- Turn 56: P1 Gregory group at Monastery [#12]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 56: P2 Martin group at Outback [#28]: Martin: H68/F3/W3, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H77/F1/W3, items [empty].
+- Turn 56: P3 Marion group at Snake Hills [#29]: Marion: H100/F4/W1, items [item_axe x2, item_empty_wineskin x2, item_full_wineskin]; Bill: H38/F4/W1, items [empty]; Frank: H75/F0/W1, items [empty].
+- Turn 56: P4 Albert group at Nameless Town [#33]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H100/F0/W4, items [empty].
+- Turn 57: P3 Marion recruited Egghead for free.
+- Turn 57: P3 Marion stationed Bill at Snake Hills.
+- Turn 57: P3 Marion hired Egghead (Mercenary) at Snake Hills [#29]; inventory: empty.
+- Turn 57: P3 Marion stationed Bill (Doctor) at Snake Hills [#29]; NPC inventory: empty; camp room items: item_iron_bars, item_knife x4, item_rope, item_water_bottle, item_wire.
+- Turn 57: P1 Gregory group at Monastery [#12]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 57: P2 Martin group at Anif [#36]: Martin: H70/F2/W2, items [item_empty_wineskin x3, item_pitchfork x2]; Stinger: H79/F0/W2, items [empty].
+- Turn 57: P3 Marion group at Snake Hills [#29]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Frank: H77/F8/W4, items [empty]; Egghead: H99/F0/W4, items [empty].
+- Turn 57: P4 Albert group at Nameless Town [#33]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H75/F0/W3, items [empty].
+- Turn 58: P2 Martin stationed Stinger at Anif.
+- Turn 58: P2 Martin stationed Stinger (Mercenary) at Anif [#36]; NPC inventory: empty; camp room items: item_knife.
+- Turn 58: P3 Marion travels toward One Man's Heaven using original amiga AI.
+- Turn 58: P3 Marion travels from Snake Hills [#29] toward One Man's Heaven [#26] (3 days).
+- Turn 58: P1 Gregory group at Monastery [#12]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 58: P2 Martin group at Anif [#36]: Martin: H72/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 58: P3 Marion group at Snake Hills [#29]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Frank: H79/F7/W4, items [empty]; Egghead: H75/F0/W4, items [empty].
+- Turn 58: P4 Albert group at Antella [#13]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H52/F0/W2, items [empty].
+- Turn 59: P2 Martin travels toward Outback using original amiga AI.
+- Turn 59: P2 Martin travels from Anif [#36] toward Outback [#28] (3 days).
+- Turn 59: P4 Albert recruited Pokerface for free.
+- Turn 59: P4 Albert hired Pokerface (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 59: P1 Gregory group at Numea [#14]: Gregory: H100/F4/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 59: P2 Martin group at Anif [#36]: Martin: H74/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 59: P3 Marion group at Snake Hills [#29]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x3]; Frank: H81/F6/W3, items [empty]; Egghead: H52/F0/W3, items [empty].
+- Turn 59: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H84/F8/W4, items [empty]; Pokerface: H99/F3/W0, items [empty].
+- Turn 60: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 60: P1 Gregory found at Numea [#14]: item_rope.
+- Turn 60: P1 Gregory retained for inventory or camp storage: item_rope.
+- Turn 60: P1 Gregory travels from Numea [#14] toward Muarab [#5] (3 days).
+- Turn 60: P4 Albert travels toward Gold Town using original amiga AI.
+- Turn 60: P4 Albert travels from Antella [#13] toward Gold Town [#20] (3 days).
+- Turn 60: P1 Gregory group at Numea [#14]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 60: P2 Martin group at Anif [#36]: Martin: H76/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 60: P3 Marion group at One Man's Heaven [#26]: Marion: H100/F5/W2, items [item_axe x2, item_empty_wineskin x3]; Frank: H83/F5/W2, items [empty]; Egghead: H29/F0/W2, items [empty].
+- Turn 60: P4 Albert group at Antella [#13]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H86/F7/W4, items [empty]; Pokerface: H100/F2/W4, items [empty].
+- Turn 61: P3 Marion defeated opposition at One Man's Heaven.
+- Turn 61: P3 Marion claimed One Man's Heaven with Frank.
+- Turn 61: P3 Marion created a camp at One Man's Heaven [#26] using Frank (Mercenary); NPC inventory: empty; camp room items: item_knife x2, item_maggots x5, item_skull.
+- Turn 61: P3 Marion room storage at One Man's Heaven [#26] gained: item_knife.
+- Turn 61: One Man's Heaven [#26] is now held by P3 Marion.
+- Turn 61: P1 Gregory group at Numea [#14]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 61: P2 Martin group at Outback [#28]: Martin: H78/F5/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 61: P3 Marion group at One Man's Heaven [#26]: Marion: H67/F4/W4, items [item_axe x2, item_empty_wineskin x3]; Egghead: H4/F0/W4, items [empty].
+- Turn 61: P4 Albert group at Antella [#13]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H88/F6/W3, items [empty]; Pokerface: H100/F1/W3, items [empty].
+- Turn 62: P2 Martin defeated opposition at Outback.
+- Turn 62: P2 Martin travels toward Anif using original amiga AI.
+- Turn 62: P2 Martin found at Outback [#28]: item_knife.
+- Turn 62: P2 Martin travels from Outback [#28] toward Anif [#36] (3 days).
+- Turn 62: Outback [#28] is now held by neutral.
+- Turn 62: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_meat].
+- Turn 62: P2 Martin group at Outback [#28]: Martin: H80/F4/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 62: P3 Marion group at One Man's Heaven [#26]: Marion: H69/F3/W4, items [item_axe x2, item_empty_wineskin x3].
+- Turn 62: P4 Albert group at Gold Town [#20]: Albert: H100/F5/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Cooper: H90/F5/W2, items [empty]; Pokerface: H100/F0/W2, items [empty].
+- Turn 63: P1 Gregory Gregory's inventory gained: item_knife.
+- Turn 63: P4 Albert defeated opposition at Gold Town.
+- Turn 63: P4 Albert claimed Gold Town with Cooper.
+- Turn 63: P4 Albert found at Gold Town [#20]: item_knife.
+- Turn 63: P4 Albert created a camp at Gold Town [#20] using Cooper (Mercenary); NPC inventory: empty; camp room items: item_knife x2, item_maggots x6.
+- Turn 63: P4 Albert room storage at Gold Town [#20] gained: item_knife.
+- Turn 63: Gold Town [#20] is now held by P4 Albert.
+- Turn 63: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 63: P2 Martin group at Outback [#28]: Martin: H82/F3/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 63: P3 Marion group at One Man's Heaven [#26]: Marion: H71/F2/W4, items [item_axe x2, item_empty_wineskin x3].
+- Turn 63: P4 Albert group at Gold Town [#20]: Albert: H64/F4/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H75/F0/W4, items [empty].
+- Turn 64: P1 Gregory travels toward Numea using original amiga AI.
+- Turn 64: P1 Gregory travels from Muarab [#5] toward Numea [#14] (3 days).
+- Turn 64: P3 Marion travels toward Snake Hills using original amiga AI.
+- Turn 64: P3 Marion travels from One Man's Heaven [#26] toward Snake Hills [#29] (3 days).
+- Turn 64: P4 Albert travels toward Antella using original amiga AI.
+- Turn 64: P4 Albert found at Gold Town [#20]: item_knife.
+- Turn 64: P4 Albert travels from Gold Town [#20] toward Antella [#13] (3 days).
+- Turn 64: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 64: P2 Martin group at Anif [#36]: Martin: H84/F2/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 64: P3 Marion group at One Man's Heaven [#26]: Marion: H73/F1/W4, items [item_axe x2, item_empty_wineskin x3].
+- Turn 64: P4 Albert group at Gold Town [#20]: Albert: H66/F3/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H52/F0/W4, items [empty].
+- Turn 65: P2 Martin upgraded Anif with item_rat_trap.
+- Turn 65: P2 Martin room storage at Anif [#36] gained: item_rat_trap.
+- Turn 65: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 65: P2 Martin group at Anif [#36]: Martin: H86/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 65: P3 Marion group at One Man's Heaven [#26]: Marion: H75/F0/W3, items [item_axe x2, item_empty_wineskin x3].
+- Turn 65: P4 Albert group at Gold Town [#20]: Albert: H68/F2/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H29/F0/W3, items [empty].
+- Turn 66: P2 Martin travels toward Nirvana using original amiga AI.
+- Turn 66: P2 Martin travels from Anif [#36] toward Nirvana [#34] (3 days).
+- Turn 66: P1 Gregory group at Numea [#14]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 66: P2 Martin group at Anif [#36]: Martin: H88/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 66: P3 Marion group at Snake Hills [#29]: Marion: H52/F0/W2, items [item_axe x2, item_empty_wineskin x3].
+- Turn 66: P4 Albert group at Antella [#13]: Albert: H70/F1/W2, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H4/F0/W2, items [empty].
+- Turn 67: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 67: P1 Gregory travels from Numea [#14] toward Muarab [#5] (3 days).
+- Turn 67: P3 Marion recruited Gordon for free.
+- Turn 67: P3 Marion upgraded Snake Hills with item_rat_trap.
+- Turn 67: P3 Marion hired Gordon (Mercenary) at Snake Hills [#29]; inventory: empty.
+- Turn 67: P3 Marion room storage at Snake Hills [#29] gained: item_rat_trap.
+- Turn 67: P1 Gregory group at Numea [#14]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 67: P2 Martin group at Anif [#36]: Martin: H90/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 67: P3 Marion group at Snake Hills [#29]: Marion: H54/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H72/F0/W1, items [empty].
+- Turn 67: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H34/F8/W4, items [empty].
+- Turn 68: P3 Marion travels toward Refinery using original amiga AI.
+- Turn 68: P3 Marion travels from Snake Hills [#29] toward Refinery [#27] (2 days).
+- Turn 68: P1 Gregory group at Numea [#14]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 68: P2 Martin group at Nirvana [#34]: Martin: H92/F5/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 68: P3 Marion group at Snake Hills [#29]: Marion: H56/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H49/F0/W4, items [empty].
+- Turn 68: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H66/F8/W4, items [empty].
+- Turn 69: P2 Martin found at Nirvana [#34]: item_gas_canister, item_knife, item_woodpile.
+- Turn 69: P2 Martin moved to strategic reserve: item_woodpile.
+- Turn 69: P2 Martin left ground items due to unavailable storage: item_gas_canister.
+- Turn 69: P4 Albert recruited Fist for free.
+- Turn 69: P4 Albert hired Fist (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 69: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 69: P2 Martin group at Nirvana [#34]: Martin: H94/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 69: P3 Marion group at Refinery [#27]: Marion: H58/F6/W3, items [item_axe x2, item_empty_wineskin x3]; Gordon: H24/F0/W3, items [empty].
+- Turn 69: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H98/F8/W4, items [empty]; Fist: H99/F3/W0, items [empty].
+- Turn 70: P2 Martin found at Nirvana [#34]: item_gas_canister, item_knife.
+- Turn 70: P2 Martin left ground items due to unavailable storage: item_gas_canister.
+- Turn 70: P3 Marion found at Refinery [#27]: item_gloves, item_spring, item_sweater.
+- Turn 70: P3 Marion retained for inventory or camp storage: item_sweater.
+- Turn 70: P4 Albert travels toward Dead Wood using original amiga AI.
+- Turn 70: P4 Albert travels from Antella [#13] toward Dead Wood [#15] (2 days).
+- Turn 70: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 70: P2 Martin group at Nirvana [#34]: Martin: H96/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 70: P3 Marion group at Refinery [#27]: Marion: H60/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H24/F8/W4, items [empty].
+- Turn 70: P4 Albert group at Antella [#13]: Albert: H100/F7/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H100/F7/W4, items [empty]; Fist: H100/F2/W4, items [empty].
+- Turn 71: P1 Gregory travels toward Sana using original amiga AI.
+- Turn 71: P1 Gregory travels from Muarab [#5] toward Sana [#1] (4 days).
+- Turn 71: P2 Martin travels toward Factory using original amiga AI.
+- Turn 71: P2 Martin found at Nirvana [#34]: item_gas_canister, item_knife.
+- Turn 71: P2 Martin left ground items due to unavailable storage: item_gas_canister.
+- Turn 71: P2 Martin travels from Nirvana [#34] toward Factory [#22] (3 days).
+- Turn 71: P3 Marion found at Refinery [#27]: item_gloves, item_spring.
+- Turn 71: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 71: P2 Martin group at Nirvana [#34]: Martin: H98/F6/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 71: P3 Marion group at Refinery [#27]: Marion: H62/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H24/F7/W4, items [empty].
+- Turn 71: P4 Albert group at Dead Wood [#15]: Albert: H100/F6/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H100/F6/W3, items [empty]; Fist: H100/F1/W3, items [empty].
+- Turn 72: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 72: P3 Marion found at Refinery [#27]: item_gloves, item_spring.
+- Turn 72: P3 Marion travels from Refinery [#27] toward Heavens Gate [#21] (2 days).
+- Turn 72: P4 Albert remains contested at Dead Wood.
+- Turn 72: P4 Albert travels toward Antella using original amiga AI.
+- Turn 72: P4 Albert travels from Dead Wood [#15] toward Antella [#13] (2 days).
+- Turn 72: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 72: P2 Martin group at Nirvana [#34]: Martin: H100/F5/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 72: P3 Marion group at Refinery [#27]: Marion: H64/F6/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H24/F6/W4, items [empty].
+- Turn 72: P4 Albert group at Dead Wood [#15]: Albert: H66/F5/W4, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H66/F5/W4, items [empty]; Fist: H60/F0/W4, items [empty].
+- Turn 73: P1 Gregory group at Muarab [#5]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 73: P2 Martin group at Factory [#22]: Martin: H100/F4/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 73: P3 Marion group at Heavens Gate [#21]: Marion: H66/F5/W3, items [item_axe x2, item_empty_wineskin x3]; Gordon: H24/F5/W3, items [empty].
+- Turn 73: P4 Albert group at Antella [#13]: Albert: H68/F4/W3, items [item_empty_wineskin, item_full_wineskin x2, item_pitchfork]; Pokerface: H68/F4/W3, items [empty]; Fist: H37/F0/W3, items [empty].
+- Turn 74: P3 Marion recruited Han for free.
+- Turn 74: P3 Marion hired Han (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 74: P4 Albert recruited Wayne for free.
+- Turn 74: P4 Albert hired Wayne (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 74: P1 Gregory group at Sana [#1]: Gregory: H100/F4/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 74: P2 Martin group at Factory [#22]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 74: P3 Marion group at Heavens Gate [#21]: Marion: H98/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H56/F8/W4, items [empty]; Han: H99/F5/W0, items [empty].
+- Turn 74: P4 Albert group at Antella [#13]: Albert: H90/F6/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H90/F6/W4, items [empty]; Fist: H59/F2/W4, items [empty]; Wayne: H99/F4/W4, items [empty].
+- Turn 75: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 75: P1 Gregory found at Sana [#1]: item_bottle, item_maggots x2, item_rope.
+- Turn 75: P1 Gregory left ground items due to unavailable storage: item_maggots x2, item_rope.
+- Turn 75: P1 Gregory travels from Sana [#1] toward Muarab [#5] (4 days).
+- Turn 75: P2 Martin travels toward Dead Wood using original amiga AI.
+- Turn 75: P2 Martin travels from Factory [#22] toward Dead Wood [#15] (2 days).
+- Turn 75: P4 Albert travels toward Numea using original amiga AI.
+- Turn 75: P4 Albert travels from Antella [#13] toward Numea [#14] (2 days).
+- Turn 75: P1 Gregory group at Sana [#1]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 75: P2 Martin group at Factory [#22]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 75: P3 Marion group at Heavens Gate [#21]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H58/F7/W4, items [empty]; Han: H100/F4/W4, items [empty].
+- Turn 75: P4 Albert group at Antella [#13]: Albert: H92/F5/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H92/F5/W4, items [empty]; Fist: H61/F1/W4, items [empty]; Wayne: H100/F3/W4, items [empty].
+- Turn 76: P1 Gregory group at Sana [#1]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 76: P2 Martin group at Dead Wood [#15]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 76: P3 Marion group at Heavens Gate [#21]: Marion: H100/F6/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H60/F6/W4, items [empty]; Han: H100/F3/W4, items [empty].
+- Turn 76: P4 Albert group at Numea [#14]: Albert: H94/F4/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H94/F4/W3, items [empty]; Fist: H63/F0/W3, items [empty]; Wayne: H100/F2/W3, items [empty].
+- Turn 77: P2 Martin recruited Burt for free.
+- Turn 77: P2 Martin stationed Burt at Dead Wood.
+- Turn 77: P2 Martin stationed Burt (Mercenary) at Dead Wood [#15]; NPC inventory: empty; camp room items: item_knife.
+- Turn 77: P3 Marion travels toward Reststop using original amiga AI.
+- Turn 77: P3 Marion travels from Heavens Gate [#21] toward Reststop [#25] (2 days).
+- Turn 77: P1 Gregory group at Sana [#1]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 77: P2 Martin group at Dead Wood [#15]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 77: P3 Marion group at Heavens Gate [#21]: Marion: H100/F5/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H62/F5/W4, items [empty]; Han: H100/F2/W4, items [empty].
+- Turn 77: P4 Albert group at Numea [#14]: Albert: H96/F8/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H96/F8/W4, items [empty]; Fist: H65/F8/W4, items [empty]; Wayne: H100/F8/W4, items [empty].
+- Turn 78: P2 Martin travels toward Antella using original amiga AI.
+- Turn 78: P2 Martin travels from Dead Wood [#15] toward Antella [#13] (2 days).
+- Turn 78: P1 Gregory group at Muarab [#5]: Gregory: H100/F5/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 78: P2 Martin group at Dead Wood [#15]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 78: P3 Marion group at Reststop [#25]: Marion: H100/F4/W3, items [item_axe x2, item_empty_wineskin x3]; Gordon: H64/F4/W3, items [empty]; Han: H100/F1/W3, items [empty].
+- Turn 78: P4 Albert group at Numea [#14]: Albert: H98/F7/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H98/F7/W4, items [empty]; Fist: H67/F7/W4, items [empty]; Wayne: H100/F7/W4, items [empty].
+- Turn 79: P3 Marion remains contested at Reststop.
+- Turn 79: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 79: P3 Marion travels from Reststop [#25] toward Heavens Gate [#21] (2 days).
+- Turn 79: P4 Albert travels toward Antella using original amiga AI.
+- Turn 79: P4 Albert travels from Numea [#14] toward Antella [#13] (2 days).
+- Turn 79: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 79: P2 Martin group at Antella [#13]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 79: P3 Marion group at Reststop [#25]: Marion: H66/F3/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H78/F0/W4, items [empty].
+- Turn 79: P4 Albert group at Numea [#14]: Albert: H100/F6/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H100/F6/W4, items [empty]; Fist: H69/F6/W4, items [empty]; Wayne: H100/F6/W4, items [empty].
+- Turn 80: P1 Gregory travels toward Sana using original amiga AI.
+- Turn 80: P1 Gregory travels from Muarab [#5] toward Sana [#1] (4 days).
+- Turn 80: P2 Martin recruited Trademan for free.
+- Turn 80: P2 Martin hired Trademan (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 80: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 80: P2 Martin group at Antella [#13]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Trademan: H74/F2/W0, items [empty].
+- Turn 80: P3 Marion group at Heavens Gate [#21]: Marion: H68/F2/W3, items [item_axe x2, item_empty_wineskin x3]; Han: H55/F0/W3, items [empty].
+- Turn 80: P4 Albert group at Antella [#13]: Albert: H100/F5/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H100/F5/W3, items [empty]; Fist: H71/F5/W3, items [empty]; Wayne: H100/F5/W3, items [empty].
+- Turn 81: P2 Martin travels toward Numea using original amiga AI.
+- Turn 81: P2 Martin travels from Antella [#13] toward Numea [#14] (2 days).
+- Turn 81: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 81: P2 Martin group at Antella [#13]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2]; Trademan: H76/F1/W4, items [empty].
+- Turn 81: P3 Marion group at Heavens Gate [#21]: Marion: H90/F4/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H77/F2/W4, items [empty].
+- Turn 81: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H100/F8/W4, items [empty]; Fist: H100/F8/W4, items [empty]; Wayne: H100/F8/W4, items [empty].
+- Turn 82: P3 Marion recruited Ivan for free.
+- Turn 82: P3 Marion hired Ivan (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 82: P4 Albert travels toward Dead Wood using original amiga AI.
+- Turn 82: P4 Albert travels from Antella [#13] toward Dead Wood [#15] (2 days).
+- Turn 82: P1 Gregory group at Muarab [#5]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 82: P2 Martin group at Numea [#14]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2]; Trademan: H78/F0/W3, items [empty].
+- Turn 82: P3 Marion group at Heavens Gate [#21]: Marion: H100/F6/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H99/F4/W4, items [empty]; Ivan: H99/F3/W1, items [empty].
+- Turn 82: P4 Albert group at Antella [#13]: Albert: H100/F7/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H100/F7/W4, items [empty]; Fist: H100/F7/W4, items [empty]; Wayne: H100/F7/W4, items [empty].
+- Turn 83: P2 Martin claimed Numea with Trademan.
+- Turn 83: P2 Martin created a camp at Numea [#14] using Trademan (Mercenary); NPC inventory: item_gas_mask; camp room items: item_knife.
+- Turn 83: P2 Martin Trademan's inventory gained: item_gas_mask.
+- Turn 83: P2 Martin room storage at Numea [#14] gained: item_knife.
+- Turn 83: Numea [#14] is now held by P2 Martin.
+- Turn 83: P1 Gregory group at Sana [#1]: Gregory: H100/F4/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 83: P2 Martin group at Numea [#14]: Martin: H100/F8/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 83: P3 Marion group at Heavens Gate [#21]: Marion: H100/F5/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H100/F3/W4, items [empty]; Ivan: H100/F2/W4, items [empty].
+- Turn 83: P4 Albert group at Dead Wood [#15]: Albert: H100/F6/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Pokerface: H100/F6/W3, items [empty]; Fist: H100/F6/W3, items [empty]; Wayne: H100/F6/W3, items [empty].
+- Turn 84: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 84: P1 Gregory found at Sana [#1]: item_bottle, item_maggots x2, item_rope.
+- Turn 84: P1 Gregory left ground items due to unavailable storage: item_maggots x2, item_rope.
+- Turn 84: P1 Gregory travels from Sana [#1] toward Muarab [#5] (4 days).
+- Turn 84: P2 Martin travels toward Muarab using original amiga AI.
+- Turn 84: P2 Martin travels from Numea [#14] toward Muarab [#5] (3 days).
+- Turn 84: P4 Albert defeated opposition at Dead Wood.
+- Turn 84: P4 Albert claimed Dead Wood with Pokerface.
+- Turn 84: P4 Albert created a camp at Dead Wood [#15] using Pokerface (Mercenary); NPC inventory: empty; camp room items: item_knife x2, item_maggots x4.
+- Turn 84: P4 Albert room storage at Dead Wood [#15] gained: item_knife.
+- Turn 84: Dead Wood [#15] is now held by P4 Albert.
+- Turn 84: P1 Gregory group at Sana [#1]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 84: P2 Martin group at Numea [#14]: Martin: H100/F7/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 84: P3 Marion group at Heavens Gate [#21]: Marion: H100/F4/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H100/F2/W4, items [empty]; Ivan: H100/F1/W4, items [empty].
+- Turn 84: P4 Albert group at Dead Wood [#15]: Albert: H66/F5/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F5/W4, items [empty]; Wayne: H100/F5/W4, items [empty].
+- Turn 85: P3 Marion travels toward Reststop using original amiga AI.
+- Turn 85: P3 Marion travels from Heavens Gate [#21] toward Reststop [#25] (2 days).
+- Turn 85: P4 Albert travels toward Antella using original amiga AI.
+- Turn 85: P4 Albert travels from Dead Wood [#15] toward Antella [#13] (2 days).
+- Turn 85: P1 Gregory group at Sana [#1]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 85: P2 Martin group at Numea [#14]: Martin: H100/F6/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 85: P3 Marion group at Heavens Gate [#21]: Marion: H100/F3/W4, items [item_axe x2, item_empty_wineskin x3]; Han: H100/F1/W4, items [empty]; Ivan: H100/F0/W4, items [empty].
+- Turn 85: P4 Albert group at Dead Wood [#15]: Albert: H68/F4/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F4/W4, items [empty]; Wayne: H100/F4/W4, items [empty].
+- Turn 86: P1 Gregory group at Sana [#1]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 86: P2 Martin group at Muarab [#5]: Martin: H100/F5/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 86: P3 Marion group at Reststop [#25]: Marion: H100/F2/W3, items [item_axe x2, item_empty_wineskin x3]; Han: H100/F0/W3, items [empty]; Ivan: H75/F0/W3, items [empty].
+- Turn 86: P4 Albert group at Antella [#13]: Albert: H70/F3/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F3/W3, items [empty]; Wayne: H100/F3/W3, items [empty].
+- Turn 87: P2 Martin remains contested at Muarab.
+- Turn 87: P2 Martin travels toward Numea using original amiga AI.
+- Turn 87: P2 Martin travels from Muarab [#5] toward Numea [#14] (3 days).
+- Turn 87: P3 Marion recruited Gordon for free.
+- Turn 87: P3 Marion defeated opposition at Reststop.
+- Turn 87: P3 Marion claimed Reststop with Han.
+- Turn 87: P3 Marion hired Gordon (Mercenary) at Reststop [#25]; inventory: empty.
+- Turn 87: P3 Marion created a camp at Reststop [#25] using Han (Mercenary); NPC inventory: empty; camp room items: item_knife x2, item_maggots x6.
+- Turn 87: P3 Marion room storage at Reststop [#25] gained: item_knife.
+- Turn 87: P4 Albert recruited Black Eye for free.
+- Turn 87: P4 Albert hired Black Eye (Mercenary) at Antella [#13]; inventory: empty.
+- Turn 87: Reststop [#25] is now held by P3 Marion.
+- Turn 87: P1 Gregory group at Muarab [#5]: Gregory: H100/F5/W1, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 87: P2 Martin group at Muarab [#5]: Martin: H61/F4/W4, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 87: P3 Marion group at Reststop [#25]: Marion: H94/F1/W4, items [item_axe x2, item_empty_wineskin x3]; Ivan: H52/F0/W4, items [empty]; Gordon: H97/F7/W3, items [empty].
+- Turn 87: P4 Albert group at Antella [#13]: Albert: H100/F8/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F8/W4, items [empty]; Wayne: H100/F8/W4, items [empty]; Black Eye: H99/F2/W1, items [empty].
+- Turn 88: P3 Marion travels toward Heavens Gate using original amiga AI.
+- Turn 88: P3 Marion travels from Reststop [#25] toward Heavens Gate [#21] (2 days).
+- Turn 88: P4 Albert travels toward Numea using original amiga AI.
+- Turn 88: P4 Albert travels from Antella [#13] toward Numea [#14] (2 days).
+- Turn 88: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 88: P2 Martin group at Muarab [#5]: Martin: H63/F3/W3, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 88: P3 Marion group at Reststop [#25]: Marion: H96/F0/W4, items [item_axe x2, item_empty_wineskin x3]; Ivan: H29/F0/W4, items [empty]; Gordon: H99/F6/W4, items [empty].
+- Turn 88: P4 Albert group at Antella [#13]: Albert: H100/F7/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F7/W4, items [empty]; Wayne: H100/F7/W4, items [empty]; Black Eye: H100/F1/W4, items [empty].
+- Turn 89: P1 Gregory travels toward Stove Vent using original amiga AI.
+- Turn 89: P1 Gregory travels from Muarab [#5] toward Stove Vent [#10] (3 days).
+- Turn 89: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 89: P2 Martin group at Numea [#14]: Martin: H65/F2/W2, items [item_empty_wineskin x3, item_pitchfork x2].
+- Turn 89: P3 Marion group at Heavens Gate [#21]: Marion: H73/F0/W3, items [item_axe x2, item_empty_wineskin x3]; Ivan: H4/F0/W3, items [empty]; Gordon: H100/F5/W3, items [empty].
+- Turn 89: P4 Albert group at Numea [#14]: Albert: H100/F6/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Fist: H100/F6/W3, items [empty]; Wayne: H100/F6/W3, items [empty]; Black Eye: H100/F0/W3, items [empty].
+- Turn 90: P3 Marion recruited Steelman for free.
+- Turn 90: P3 Marion hired Steelman (Mercenary) at Heavens Gate [#21]; inventory: empty.
+- Turn 90: P4 Albert defeated opposition at Numea.
+- Turn 90: P4 Albert claimed Numea with Fist.
+- Turn 90: P4 Albert created a camp at Numea [#14] using Fist (Mercenary); NPC inventory: item_gas_mask; camp room items: item_knife x2.
+- Turn 90: P4 Albert Fist's inventory gained: item_gas_mask.
+- Turn 90: P4 Albert room storage at Numea [#14] gained: item_knife.
+- Turn 90: Numea [#14] is now held by P4 Albert.
+- Turn 90: Devil Rock [#19] is now held by neutral.
+- Turn 90: Nirvana [#34] is now held by neutral.
+- Turn 90: Anif [#36] is now held by neutral.
+- Turn 90: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 90: P3 Marion group at Heavens Gate [#21]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Ivan: H34/F8/W4, items [empty]; Gordon: H100/F8/W4, items [empty]; Steelman: H99/F0/W0, items [empty].
+- Turn 90: P4 Albert group at Numea [#14]: Albert: H74/F5/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F5/W4, items [empty]; Black Eye: H58/F0/W4, items [empty].
+- Turn 91: P3 Marion travels toward Reststop using original amiga AI.
+- Turn 91: P3 Marion travels from Heavens Gate [#21] toward Reststop [#25] (2 days).
+- Turn 91: P4 Albert found at Numea [#14]: item_empty_wineskin x3, item_gas_mask, item_pitchfork x2.
+- Turn 91: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 91: P3 Marion group at Heavens Gate [#21]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Ivan: H34/F7/W4, items [empty]; Gordon: H100/F7/W4, items [empty]; Steelman: H75/F0/W4, items [empty].
+- Turn 91: P4 Albert group at Numea [#14]: Albert: H76/F4/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F4/W4, items [empty]; Black Eye: H35/F0/W4, items [empty].
+- Turn 92: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 92: P1 Gregory found at Stove Vent [#10]: item_knife.
+- Turn 92: P1 Gregory travels from Stove Vent [#10] toward Muarab [#5] (3 days).
+- Turn 92: P4 Albert found at Numea [#14]: item_empty_wineskin x3, item_gas_mask, item_pitchfork x2.
+- Turn 92: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 92: P3 Marion group at Reststop [#25]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x3]; Ivan: H34/F6/W3, items [empty]; Gordon: H100/F6/W3, items [empty]; Steelman: H52/F0/W3, items [empty].
+- Turn 92: P4 Albert group at Numea [#14]: Albert: H78/F3/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F3/W4, items [empty]; Black Eye: H10/F0/W4, items [empty].
+- Turn 93: P3 Marion stationed Ivan at Reststop.
+- Turn 93: P3 Marion stationed Ivan (Mercenary) at Reststop [#25]; NPC inventory: empty; camp room items: item_knife x2.
+- Turn 93: P4 Albert travels toward Muarab using original amiga AI.
+- Turn 93: P4 Albert found at Numea [#14]: item_empty_wineskin x3, item_gas_mask, item_pitchfork x2.
+- Turn 93: P4 Albert travels from Numea [#14] toward Muarab [#5] (3 days).
+- Turn 93: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 93: P3 Marion group at Reststop [#25]: Marion: H100/F8/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H100/F8/W4, items [empty]; Steelman: H54/F8/W4, items [empty].
+- Turn 93: P4 Albert group at Numea [#14]: Albert: H80/F2/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F2/W4, items [empty].
+- Turn 94: P3 Marion travels toward Sherwood using original amiga AI.
+- Turn 94: P3 Marion travels from Reststop [#25] toward Sherwood [#24] (4 days).
+- Turn 94: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 94: P3 Marion group at Reststop [#25]: Marion: H100/F7/W4, items [item_axe x2, item_empty_wineskin x3]; Gordon: H100/F7/W4, items [empty]; Steelman: H56/F7/W4, items [empty].
+- Turn 94: P4 Albert group at Numea [#14]: Albert: H82/F1/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F1/W3, items [empty].
+- Turn 95: P1 Gregory recruited Brian for free.
+- Turn 95: P1 Gregory stationed Brian at Muarab.
+- Turn 95: P1 Gregory stationed Brian (Mercenary) at Muarab [#5]; NPC inventory: empty; camp room items: item_knife, item_rat_trap, item_rats x5.
+- Turn 95: P1 Gregory group at Muarab [#5]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 95: P3 Marion group at Reststop [#25]: Marion: H100/F6/W3, items [item_axe x2, item_empty_wineskin x3]; Gordon: H100/F6/W3, items [empty]; Steelman: H58/F6/W3, items [empty].
+- Turn 95: P4 Albert group at Muarab [#5]: Albert: H84/F0/W2, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork]; Wayne: H28/F0/W2, items [empty].
+- Turn 96: P1 Gregory travels toward Stove Vent using original amiga AI.
+- Turn 96: P1 Gregory travels from Muarab [#5] toward Stove Vent [#10] (3 days).
+- Turn 96: P4 Albert remains contested at Muarab.
+- Turn 96: P4 Albert travels toward Numea using original amiga AI.
+- Turn 96: P4 Albert travels from Muarab [#5] toward Numea [#14] (3 days).
+- Turn 96: P1 Gregory group at Muarab [#5]: Gregory: H100/F7/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 96: P3 Marion group at Reststop [#25]: Marion: H100/F5/W2, items [item_axe x2, item_empty_wineskin x3]; Gordon: H100/F5/W2, items [empty]; Steelman: H60/F5/W2, items [empty].
+- Turn 96: P4 Albert group at Muarab [#5]: Albert: H37/F0/W4, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork].
+- Turn 97: P1 Gregory group at Muarab [#5]: Gregory: H100/F6/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 97: P3 Marion group at Sherwood [#24]: Marion: H100/F4/W1, items [item_axe x2, item_empty_wineskin x3]; Gordon: H100/F4/W1, items [empty]; Steelman: H62/F4/W1, items [empty].
+- Turn 97: P4 Albert group at Muarab [#5]: Albert: H12/F0/W3, items [item_empty_wineskin x2, item_full_wineskin, item_pitchfork].
+- Turn 98: P3 Marion defeated opposition at Sherwood.
+- Turn 98: P3 Marion claimed Sherwood with Gordon.
+- Turn 98: P3 Marion found at Sherwood [#24]: item_ammunition, item_bottle, item_maggots, item_sweater.
+- Turn 98: P3 Marion moved to strategic reserve: item_bottle.
+- Turn 98: P3 Marion retained for inventory or camp storage: item_maggots.
+- Turn 98: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 98: P3 Marion created a camp at Sherwood [#24] using Gordon (Mercenary); NPC inventory: empty; camp room items: item_knife x2, item_maggots x6.
+- Turn 98: P3 Marion room storage at Sherwood [#24] gained: item_knife.
+- Turn 98: Sherwood [#24] is now held by P3 Marion.
+- Turn 98: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F5/W2, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 98: P3 Marion group at Sherwood [#24]: Marion: H62/F3/W4, items [item_axe x2, item_empty_wineskin x3]; Steelman: H34/F3/W4, items [empty].
+- Turn 98: P4 Albert group at Numea [#14]: Albert: H0/F0/W2, items [empty].
+- Turn 99: P1 Gregory travels toward Muarab using original amiga AI.
+- Turn 99: P1 Gregory found at Stove Vent [#10]: item_knife.
+- Turn 99: P1 Gregory travels from Stove Vent [#10] toward Muarab [#5] (3 days).
+- Turn 99: P3 Marion found at Sherwood [#24]: item_ammunition, item_sweater.
+- Turn 99: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 99: P4 Albert found at Numea [#14]: item_empty_wineskin x3, item_gas_mask, item_pitchfork x2.
+- Turn 99: Numea [#14] is now held by neutral.
+- Turn 99: Dead Wood [#15] is now held by neutral.
+- Turn 99: Gold Town [#20] is now held by neutral.
+- Turn 99: Nameless Town [#33] is now held by neutral.
+- Turn 99: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F8/W4, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 99: P3 Marion group at Sherwood [#24]: Marion: H64/F2/W4, items [item_axe x2, item_empty_wineskin x3]; Steelman: H34/F2/W4, items [empty].
+- Turn 100: P3 Marion travels toward Reststop using original amiga AI.
+- Turn 100: P3 Marion found at Sherwood [#24]: item_ammunition, item_sweater.
+- Turn 100: P3 Marion left ground items due to unavailable storage: item_sweater.
+- Turn 100: P3 Marion travels from Sherwood [#24] toward Reststop [#25] (4 days).
+- Turn 100: P1 Gregory group at Stove Vent [#10]: Gregory: H100/F7/W3, items [item_axe, item_empty_wineskin, item_full_wineskin x2, item_knife, item_meat].
+- Turn 100: P3 Marion group at Sherwood [#24]: Marion: H66/F1/W4, items [item_axe x2, item_empty_wineskin x3]; Steelman: H34/F1/W4, items [empty].
+
+Repeated attack plans (review only; restarts can be legitimate)
+None.
